@@ -1209,4 +1209,154 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-kalecik',
+    reportCode: 'Çevre Denetimi · Kalecik',
+    year: 2013,
+    auditPeriod: '2003–2013 (15 Temmuz 2013 Kazası)',
+    institution: 'Çevre Koruma Dairesi & Aksa Enerji (Kalecik – Bafra)',
+    title: 'Denizimiz İhmale Gelmez: Kalecik Fuel Oil Felaketi',
+    subtitle: '10 yıl denetlenmeyen boru hattı, olmayan acil müdahale planı ve 13 kilometrelik kıyı şeridini karartan petrol sızıntısının dersi.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-kalecik/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Çevre Denetimi', 'Deniz Kirliliği', 'Kriz Yönetimi'],
+    keyMetrics: [
+      { label: 'Kirlenen Kıyı Şeridi', value: '12,5–13 km', tone: 'danger' },
+      { label: 'Denize Akan Fuel Oil', value: '100–200 Ton', tone: 'danger' },
+      { label: 'Kontamine Atık Miktarı', value: '~1.000 Ton', tone: 'warning' },
+      { label: 'Kesilen İdari Ceza', value: '2 × 84.900 TL', tone: 'neutral' },
+    ],
+    takeaway:
+      'Denizimiz, içme suyumuz ve kıyılarımız ihmale gelmez. Çevre felaketlerini önlemek için olay sonrası ceza kesmek yetmez; düzenli teknik denetim, hazır acil müdahale planları ve net yetki paylaşımı şarttır.',
+    pages: [
+      {
+        number: 1,
+        title: '10 Yıl Hiç Denetlenmeyen Boru Hattı',
+        image: 'assets/comics/rapor-kalecik/page-1.png',
+        alt: 'Sayfa 1: Kalecik kıyısında genç gözlemci Deniz, balıkçı Hasan Usta ve denetim uzmanı Serkan; 2003te kurulan ve 10 yıl hiç denetlenmeyen akaryakıt boru hattı ile 11 Temmuz 2013te sızıntı yapan izinsiz yedek hat.',
+        summary:
+          'KKTC’nin 396 km’lik kıyı şeridi turizm, balıkçılık ve içme suyu için hayati önem taşıyor. Ancak Kalecik’te 2003’te kurulan ilk akaryakıt boru hattı tam 10 yıl hiç denetlenmemiş! Onay beklenmeden kurulan yedek hat 11 Temmuz 2013’te sızıntı yapınca, 12 Temmuz saat 15.00’te tekrar bu kontrolsüz eski hatta dönülmüş.',
+        callout: '10 yıl boyunca tek bir kontrolden geçmeyen eski boru hattına dönülmesi felakete davetiye çıkardı.',
+        terms: [
+          {
+            term: 'Akaryakıt Aktarım Hattı',
+            definition: 'Açık denizdeki şamandıraya yanaşan tankerlerden kıyıdaki enerji santraline yakıt taşıyan deniz altı boru sistemi.',
+          },
+          {
+            term: 'Periyodik Denetim',
+            definition: 'Yüksek riskli sanayi ve enerji hatlarının sızıntı veya kopma yaşanmadan önce düzenli aralıklarla uzmanlarca kontrol edilmesi.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: '15 Temmuz 23.43: Kopan Hat ve Olmayan Plan',
+        image: 'assets/comics/rapor-kalecik/page-2.png',
+        alt: 'Sayfa 2: 15 Temmuz 2013 saat 23.43te M/T İsmail Kaptanoğlu tankerinden tahliye sürerken boru bağlantısının kopması, acil müdahale planı olmaması ve kurumların geç haber alması.',
+        summary:
+          '15 Temmuz 2013 saat 23.43’te M/T İsmail Kaptanoğlu tankerinden tahliye sürerken esnek ve çelik bağlantı kopuyor! Koyu ve yapışkan fuel oil denize yayılırken ne Aksa Enerji’nin ne de Kalecik bölgesinin bir Acil Müdahale Planı var. İskele Polisi, Çevre Koruma Dairesi ve Sahil Güvenlik kazayı çok geç öğreniyor; yetkili kurum bile belirsiz!',
+        callout: 'Acil Müdahale Planı olmayınca kaza anında kimin aranacağı ve ilk adımı kimin atacağı bilinemedi.',
+        terms: [
+          {
+            term: 'Fuel Oil',
+            definition: 'Elektrik santrallerinde kullanılan, suda kolayca dağılmayan, koyu kıvamlı ve deniz canlılarına ağır zarar veren yapışkan petrol yakıtı.',
+          },
+          {
+            term: 'Acil Müdahale Planı',
+            definition: 'Kaza veya çevre sızıntısı anında hangi kurumun dakikalar içinde ne yapacağını, iletişim zincirini ve ekipmanı önceden belirleyen kriz rehberi.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Koca Gece Akan Yakıt ve Yetersiz Ekipman',
+        image: 'assets/comics/rapor-kalecik/page-3.png',
+        alt: 'Sayfa 3: Müdahalenin ancak sabah 05.00te başlaması, K.T. Kıyı Emniyetinden 400 m ve Güney Kıbrıstan 600 m bariyer alınması, Martı Ltd. temizlik ekibinin 2 gün sonra ulaşması ve 100-200 ton tartışması.',
+        summary:
+          'Yetki karmaşası ve plansızlık yüzünden müdahale ancak sabah 05.00’te başlıyor — fuel oil koca gece denize akıyor! Eldeki ekipman yetersiz kalınca K.T. Kıyı Emniyeti’nden 400 m, Güney Kıbrıs’tan Ticaret Odası eliyle 600 m bariyer alınıyor. Türkiye’den çağrılan uzman temizlik ekibi (Martı Ltd.) ise ancak 2 gün sonra ulaşabiliyor.',
+        callout: 'Resmi kayıt ~100 ton, akademisyenler ~200 ton fuel oil döküldüğünü belirtiyor; yeniden hesaplama önerisi dikkate alınmadı.',
+        terms: [
+          {
+            term: 'Bariyer Sistemi',
+            definition: 'Denize dökülen petrolün açık sulara ve kıyılara yayılmasını durdurmak için su yüzeyine serilen yüzer engel zinciri.',
+          },
+          {
+            term: 'Yetki Karmaşası',
+            definition: 'Kriz anında birden fazla kurum arasında sorumluluk sınırlarının net olmaması nedeniyle kritik saatlerin kaybedilmesi.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: '13 Kilometre Kararan Kıyı ve Felç Olan Yaşam',
+        image: 'assets/comics/rapor-kalecik/page-4.png',
+        alt: 'Sayfa 4: Aksadan Bafraya 12,5-13 km kıyının kirlenmesi, Tahal Ltd. su arıtma tesisinin 19 gün durması, Deepsea Fisheries balık çiftliğinin kirlenmesi ve Thalassa Resort kumsalının fuel oil kaplanması.',
+        summary:
+          'Aksa santralinden Bafra Turizm Bölgesi’ne uzanan 12,5–13 km kıyı şeridi (KKTC kıyılarının %3’ü) yoğun biçimde kirleniyor. Kazanın merkezindeki 1 km’de kayalarda tek bir deniz canlısı kalmıyor! Tahal Ltd. su arıtma tesisi 19 gün duruyor, su tankerlerle taşınıyor; balık avcılığı 7 Kasım 2013’e dek yasaklanıyor ve plajlar fuel oil ile kaplanıyor.',
+        callout: 'Bir boru hattı ihmali aynı anda içme suyunu, balıkçılığı, deniz ekosistemini ve turizmi vurdu.',
+        terms: [
+          {
+            term: 'Su Arıtma Tesisi',
+            definition: 'Deniz suyunu arıtarak bölge halkına ve turizm tesislerine temiz kullanma/içme suyu sağlayan kritik altyapı tesisi.',
+          },
+          {
+            term: 'Deniz Ekosistemi',
+            definition: 'Kıyı kayalıklarından açık denize kadar tüm balık, yosun ve deniz canlılarının birbirine bağlı yaşam ağı.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: '1.000 Ton Kontamine Atık ve Toplanmayan Komite',
+        image: 'assets/comics/rapor-kalecik/page-5.png',
+        alt: 'Sayfa 5: Yaklaşık 1.000 ton kontamine atığın bertaraf edilememesi, DAÜ SAGAM izlemesi, iki tarafa kesilen 84.900er TL ceza ve Ağustos 2013te kurulan Kriz Yönetim Komitesinin hiç toplanmaması.',
+        summary:
+          'Yaklaşık 1.000 ton petrolle kirlenmiş kum, varil ve malzemenin bertarafı çözülemedi. Çevre Koruma Dairesi’nin denetleyecek uzmanı olmadığı için izlemeyi Aksa Enerji’nin anlaştığı DAÜ SAGAM yaptı. Mali zarar tespiti belirsiz kalırken yalnızca iki tarafa 84.900’er TL ceza kesildi; Ağustos 2013’te kurulan Kriz Yönetim Komitesi bile hiç toplanmadı!',
+        callout: 'Tek başına ceza yetmez: Düzenli denetim, hazır acil müdahale planları ve net yetki paylaşımı şart.',
+        terms: [
+          {
+            term: 'Kontamine Atık',
+            definition: 'Petrol veya tehlikeli kimyasallarla kirlenmiş, doğaya geri bırakılamayan ve özel yöntemlerle bertaraf edilmesi gereken kum, varil ve malzemeler.',
+          },
+          {
+            term: 'Kriz Yönetim Komitesi',
+            definition: 'Büyük çevre veya afet olaylarında tüm kurumları tek merkezden koordine edip önleyici planlar üretmekle görevli kurul.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: '15 Temmuz 2013 gecesi 23.43’te boru hattı koptuktan sonra müdahale neden ancak sabah 05.00’te başlayabildi?',
+        options: [
+          'Denizde şiddetli kar fırtınası vardı.',
+          'Acil müdahale planı yoktu, kurumlar geç haberdar oldu ve yetki karmaşası yaşandı.',
+          'Tanker kaptanı sızıntıyı 1 hafta sonra fark etti.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Ne santralin ne de bölgenin acil müdahale planı olmadığı için kurumlar geç öğrendi ve fuel oil koca gece denize aktı.',
+      },
+      {
+        question: 'Kalecik fuel oil sızıntısı bölgedeki günlük yaşamı ve doğayı nasıl etkiledi?',
+        options: [
+          'Sadece santral binasının duvarı kirlendi.',
+          '12,5–13 km kıyı kirlendi, su arıtma tesisi 19 gün durdu, balık avcılığı aylarca yasaklandı ve plajlar kapandı.',
+          'Hiçbir canlı veya tesis etkilenmedi.',
+        ],
+        correctIndex: 1,
+        explanation: 'Harika! Kıyıların %3’ü kirlendi; içme suyu arıtma tesisi, balıkçılık, turizm ve deniz canlıları ağır darbe aldı.',
+      },
+      {
+        question: 'Denetim uzmanına göre bu tür çevre felaketlerinin tekrarlanmaması için asıl gereken nedir?',
+        options: [
+          'Yalnızca olay sonrası küçük idari cezalar kesmek.',
+          'Düzenli teknik denetim, hazır acil müdahale planları ve net yetki paylaşımı.',
+          'Tüm deniz taşımacılığını tamamen yasaklamak.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Tek başına ceza çevreyi geri getirmez; düzenli denetim, hazır kriz planı ve net sorumluluk paylaşımı şarttır.',
+      },
+    ],
+  },
 ];
