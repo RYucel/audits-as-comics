@@ -617,4 +617,150 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md62026',
+    reportCode: 'MD 6/2026',
+    year: 2026,
+    auditPeriod: '2008–2023 (17 Mart 2026 Raporu)',
+    institution: 'Türk Ajansı-Kıbrıs (T.A.K.)',
+    title: 'Zamanında Takip Edilmeyen Eski Haber Borçları',
+    subtitle: 'Yıllarca bekletilen abone faturaları zamanaşımı, tasfiye ve ulaşılamayan adresler yüzünden nasıl tahsil edilemez hale geldi?',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md62026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Kamu Alacakları', 'Zamanaşımı', 'Medya & Ajans'],
+    keyMetrics: [
+      { label: '2019 Toplam Alacak', value: '184.107 TL', tone: 'neutral' },
+      { label: 'Açık Yerel Alacaklar', value: '2.888,40 TL', tone: 'warning' },
+      { label: 'Yurt Dışı Alacak (I.R.N.A.)', value: '4.500 USD', tone: 'danger' },
+      { label: 'Takip Yasası', value: '48/1977 Yasa', tone: 'neutral' },
+    ],
+    takeaway:
+      'Kamu kurumlarında "vakit nakittir" sözü gerçek anlamını taşır: Zamanında takip edilmeyen faturalar zamanaşımına uğrar, şirketler kapanır ve kamu geliri kalıcı olarak kaybolur.',
+    pages: [
+      {
+        number: 1,
+        title: 'Eski Dosyalar Yeniden Masada',
+        image: 'assets/comics/rapor-md62026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Uzman Denetçisi Dr. Feray Türker Yüksekbaş ve T.A.K. muhasebe görevlisi, 2008, 2009 ve 2013 yıllarından kalan ödenmemiş abone alacaklarını inceliyor.',
+        summary:
+          '2009 yılında yerel basına haber hizmeti ücretsiz hale gelse de 2008, 2009 ve 2013 yıllarından kalan borçlar hâlâ kapanmamış! 2019 raporu sonrası 184.107,41 TL’lik alacağın çoğu tahsil edilmiş, ancak geriye kalan yüksek riskli dosyalar 2023 hesabında hâlâ açık görünüyor.',
+        callout: 'T.A.K. kamu adına haber üretir; Sayıştay ise ajansın mali hesaplarını ve alacak takibini denetler.',
+        terms: [
+          {
+            term: 'Abone Alacağı',
+            definition: 'Haber ajansının hizmet verdiği gazete, TV veya ajanslara kestiği ancak henüz tahsil edemediği fatura tutarı.',
+          },
+          {
+            term: 'Yüksek Riskli Alacak',
+            definition: 'Üzerinden uzun yıllar geçtiği veya borçlu kuruma ulaşılamadığı için tahsil edilme ihtimali iyice azalmış borç dosyası.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Geç Kalınınca Kapanan Hukuk Yolu',
+        image: 'assets/comics/rapor-md62026/page-2.png',
+        alt: 'Sayfa 2: Havadis Gazetesine açılan davanın 31.03.2023te zamanaşımından reddedilmesi ve Akdeniz TVnin 05.10.2015te tasfiye edilip kapanması.',
+        summary:
+          'Ödenmeyen borçları mahkemeyle almak neden mümkün olmadı? Çünkü geç kalınınca hukuk yolu da kapanıyor! Havadis Gazetesi’ne dava geç açıldığı için mahkeme 31.03.2023’te zamanaşımından davayı reddetti; Akdeniz TV ise 05.10.2015’te tasfiye edilip kapandığı için ortada muhatap kalmadı.',
+        callout: 'Zamanında takip edilmeyen her kamu alacağı doğrudan gelir kaybına dönüşür.',
+        terms: [
+          {
+            term: 'Zamanaşımı',
+            definition: 'Yasanın tanıdığı dava açma süresi dolduğunda, borç gerçek olsa bile mahkemenin talebi reddetmesi.',
+          },
+          {
+            term: 'Tasfiye',
+            definition: 'Bir şirketin mahkeme veya yasal süreçle mal varlığının dağıtılıp tüzel kişiliğinin tamamen kapatılması.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Adres Yoksa Tebligat da Yok',
+        image: 'assets/comics/rapor-md62026/page-3.png',
+        alt: 'Sayfa 3: Ortam Gazetesinin 962,80 TL ve ART Yayıncılığın 1.925,60 TL açık borçları, faaliyet izi bulunamadığı için tebligat yapılamaması.',
+        summary:
+          'Kayıtlarda açık duran iki yerel dosya daha var: Ortam Gazetesi (962,80 TL) ve ART Yayıncılık (1.925,60 TL). Her iki şirket de yıllardır fiilen faaliyette değil; ART en son 2011’de zarar bildirip 2012’de GSM kulelerini satmış. Geçerli adres olmadığı için resmi tebligat yapılamıyor ve dava açılamıyor.',
+        callout: 'Hukuk bürosu, fiilen faaliyette olmayan ve adresi bulunamayan şirketlere dava açamadı.',
+        terms: [
+          {
+            term: 'Tebligat',
+            definition: 'Resmi borç veya dava bildiriminin borçlu muhataba yasal usullerle ulaştırılması işlemi.',
+          },
+          {
+            term: 'Fiili Faaliyet',
+            definition: 'Bir şirketin kağıt üzerinde açık görünmesinin ötesinde, gerçekten çalışıyor ve ulaşılabilir durumda olması.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Tahran’a Uzanan 4.500 Dolarlık Dosya',
+        image: 'assets/comics/rapor-md62026/page-4.png',
+        alt: 'Sayfa 4: Tahran merkezli I.R.N.A. haber ajansının 4.500 USD borcu, 2013 sonunda hizmetin kesilmesi ve yurt dışı takibin zorluğu.',
+        summary:
+          'Yurt dışından kalan tek yüksek riskli dosya ise Tahran merkezli İran haber ajansı I.R.N.A.’nın 4.500,00 USD tutarındaki borcu. T.A.K., devletin sesini dış dünyada duyurmak için bir süre ödemesiz yayın vermiş, tahsilat olmayınca 2013 sonunda hizmeti kesmiş. Merkez yurt dışında olunca hukuki takip çıkmaza girmiş.',
+        callout: 'T.A.K. Yönetim Kurulu, I.R.N.A. borcu için yeniden resmi tebligat yapılmasını öneriyor.',
+        terms: [
+          {
+            term: 'I.R.N.A.',
+            definition: 'İran İslam Cumhuriyeti resmi haber ajansı (Islamic Republic News Agency — Tahran merkezli).',
+          },
+          {
+            term: 'Yurt Dışı Hukuki Takip',
+            definition: 'Farklı bir ülkedeki kuruma karşı borç tahsili ve resmi bildirim yürütmenin diplomatik ve hukuki zorlukları.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: '48/1977 Sayılı Yasa ile Resmi Takip Çağrısı',
+        image: 'assets/comics/rapor-md62026/page-5.png',
+        alt: 'Sayfa 5: 17 Mart 2026 tarihli MD 6/2026 Sayıştay Denetim Raporu, 48/1977 sayılı Kamu Alacakları Tahsili Usulü Yasası kapsamında takip çağrısı ve düzenli fatura takibi sözü.',
+        summary:
+          '17 Mart 2026 tarihli MD 6/2026 Sayıştay Raporu net bir yol çiziyor: Açık kalan Ortam Gazetesi (962,80 TL), ART Yayıncılık (1.925,60 TL) ve I.R.N.A. (4.500 USD) dosyaları için borçlularla yeniden temas kurulmalı ve 48/1977 sayılı Yasa kapsamında resmi takip yürütülmeli!',
+        callout: 'Kamu kaynağını korumanın tek yolu, her faturayı yasal süresi dolmadan düzenli takip etmektir.',
+        terms: [
+          {
+            term: '48/1977 Sayılı Yasa',
+            definition: 'Kamu Alacakları Tahsili Usulü Yasası — devlet kurumlarının ödenmeyen alacaklarını yasal yollarla tahsil etmek için izlediği resmi takip düzeni.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: 'Havadis Gazetesi’ne açılan alacak davası mahkeme tarafından 31.03.2023’te neden reddedildi?',
+        options: [
+          'Fatura yanlış para birimiyle kesilmişti.',
+          'Dava geç açıldığı için zamanaşımına uğradı.',
+          'Gazete borcunu peşin ödemişti.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Yasal dava açma süresi dolduğu için mahkeme talebi zamanaşımından reddetti.',
+      },
+      {
+        question: 'ART Yayıncılık’a neden dava açılamadı?',
+        options: [
+          'Fiilen faaliyette olmadığı ve geçerli adresi bulunamadığı için resmi tebligat yapılamadı.',
+          'Şirket borcunu taksitlendirdi.',
+          'Borç tutarı yasal sınırın altındaydı.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! Adresi bulunamayan ve yıllar önce faaliyeti durmuş şirketlere resmi tebligat ulaştırılamadığı için takip tıkanır.',
+      },
+      {
+        question: 'Sayıştay MD 6/2026 raporunda açık kalan alacaklar için hangi yasa kapsamında takip yapılmasını istedi?',
+        options: [
+          'Kılavuzluk Tüzüğü kapsamında.',
+          '48/1977 sayılı Kamu Alacakları Tahsili Usulü Yasası kapsamında.',
+          'Hiçbir işlem yapılmadan borçların silinmesini istedi.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Kamu kurumları ödenmeyen alacaklarını 48/1977 sayılı Yasa çerçevesinde zamanında takip etmekle yükümlüdür.',
+      },
+    ],
+  },
 ];

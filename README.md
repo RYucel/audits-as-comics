@@ -8,6 +8,7 @@ Gençlere KKTC Sayıştay denetim raporlarını anlaşılır, görsel ve etkile�
 2. **MD 21/2026** — *Milyonluk Müze Turnikeleri Neden Hiç Çalışmadı?* (Eski Eserler ve Müzeler Dairesi)
 3. **MD 4/2026** — *Tek Bir Parantezle Aşılan Yasa* (KKTC Kalkınma Bankası — SÜTEK & TÜK)
 4. **MD 19/2026** — *20 Yıl Tek Taş Onarılmayan Tarihi Harup Ambarı* (Eski Eserler ve Müzeler Dairesi — Esentepe)
+5. **MD 6/2026** — *Zamanında Takip Edilmeyen Eski Haber Borçları* (Türk Ajansı-Kıbrıs — T.A.K.)
 
 ## Özellikler
 
