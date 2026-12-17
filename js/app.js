@@ -571,11 +571,14 @@ function renderLibrary() {
     `
   ).join('');
 
+  const totalPages = COMIC_BOOKS.reduce((sum, b) => sum + b.pages.length, 0);
+  const totalQuestions = COMIC_BOOKS.reduce((sum, b) => sum + (b.quiz?.length || 0), 0);
+
   els.libraryList.innerHTML = `
     ${booksHtml}
     <div class="library-upcoming">
-      <strong>Yeni Sayılar Yolda</strong>
-      Sıradaki Sayıştay raporları eklendikçe bu kitaplıkta yeni ciltler olarak yerini alacak.
+      <strong>2026 Seçkisi · ${COMIC_BOOKS.length} Cilt Tamamlandı</strong>
+      Toplam ${totalPages} çizgi roman sayfası ve ${totalQuestions} soruluk Mini Denetçi Testi ile KKTC Sayıştay raporları gençlerin dilinde.
     </div>
   `;
 
