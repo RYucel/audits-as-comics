@@ -913,4 +913,154 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md132026',
+    reportCode: 'MD 13/2026',
+    year: 2026,
+    auditPeriod: '2024–2025 (19 Haziran 2026 Raporu)',
+    institution: 'KIB-TEK (Kıbrıs Türk Elektrik Kurumu)',
+    title: '4,3 Milyon Euro’luk Sayaç İhalesinde Eriyen Kalkan',
+    subtitle: '34.000 elektrik sayacı ihalesinde esnetilen kurallar, ödenen 14,8 milyon TL KDV ve 20.000 sayacı korumasız bırakan sıfırlanmış teminatın hikâyesi.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md132026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Enerji & İhale', 'Teminat Kalkanı', 'Kamu Zararı'],
+    keyMetrics: [
+      { label: 'İhale Bedeli (34.000 Sayaç)', value: '4.346.740 €', tone: 'neutral' },
+      { label: 'Kurumca Ödenen KDV', value: '14.848.461 TL', tone: 'danger' },
+      { label: 'Kalan Garanti Teminatı', value: '0 €', tone: 'danger' },
+      { label: 'Hukuk Dairesine Giden', value: '6 Bulgu', tone: 'warning' },
+    ],
+    takeaway:
+      'İhale sözleşmesindeki her kural —yazılı bildirim, menşe şartı, vergi kesintisi ve teminat mektubu— halkın parasını koruyan bir kalkan gibidir. Esnetilen her kural o kalkanı eritir.',
+    pages: [
+      {
+        number: 1,
+        title: '4,3 Milyon Euro’luk İhale ve 220.000 Euro’luk Kalkan',
+        image: 'assets/comics/rapor-md132026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Denetçisi Elif Biryılmaz Karakaşlı ve KIB-TEK Genel Müdürü Dalman Aydın; 34.000 elektrik sayacı için 4.346.740 Euro ihale, 220.000 EUR kesin teminat kalkanı ve Eylül 2024 tayfunu.',
+        summary:
+          'KIB-TEK, 17 Temmuz 2024’te 34.000 elektrik sayacı için 4.346.740 Euro’luk dev bir sözleşme imzalıyor. İş yarım kalırsa veya sayaçlar 5 yıl içinde bozulursa kurumu koruyacak 220.000 Euro’luk Kesin Teminat Mektubu masada. Ancak Eylül 2024’te Uzak Doğu’dan gelen bir tayfun tüm kuralları sarsıyor!',
+        callout: 'Kesin Teminat Mektubu, bir kamu ihalesinde vatandaşın parasını koruyan en kritik finansal kalkandır.',
+        terms: [
+          {
+            term: 'Kesin Teminat Mektubu',
+            definition: 'Yüklenici firma işi yarım bırakır veya garanti süresinde ürün arızalanırsa kamu kurumunun zararını karşılamak için el koyabileceği banka güvencesi.',
+          },
+          {
+            term: 'Sevkiyat Takvimi',
+            definition: 'Sözleşmede ürünlerin hangi tarihlerde ve kaç parti halinde teslim edileceğini bağlayıcı biçimde belirleyen plan.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: '8 Günlük Tayfun, 30 Günlük Ek Süre',
+        image: 'assets/comics/rapor-md132026/page-2.png',
+        alt: 'Sayfa 2: Bebinca Tayfunu nedeniyle 8 günlük gemi gecikmesi, tarihsiz ve 21. güne taşmış dilekçe, sözlü bildirimle verilen 30 gün ek süre ve uzatılmayan 220.000 EUR teminat.',
+        summary:
+          'Bebinca Tayfunu gemiyi 8 gün geciktiriyor. Mücbir sebep sayılması için 20 gün içinde yazılı başvuru şartken dilekçe tarihsiz ve 21. güne taşmış! Üstelik 8 günlük gecikmeye sözlü bildirimle tam 30 gün ek süre verilmiş; kabul tarihi kayınca 220.000 Euro’luk teminat süresi de 12.12.2029’a uzatılmamış.',
+        callout: 'Sözleşmede yazılı bildirim ve süre sınırları açıkça yazılıdır; sözlü uzatmalar kamu hakkını zayıflatır.',
+        terms: [
+          {
+            term: 'Mücbir Sebep',
+            definition: 'Tayfun, deprem gibi tarafların elinde olmayan ve teslimatı engelleyen olağanüstü doğa veya hukuk olayları. Resmi belge ve yasal süre içinde bildirim gerektirir.',
+          },
+          {
+            term: 'Paraf',
+            definition: 'Bir belgenin incelendiğini veya onaylandığını gösteren yetkili kişinin kısa el imzası. Kime ait olduğu belli olmayan paraflar geçerlilik sorunu yaratır.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Eksik Evrakla Tam Ödeme ve 14,8 Milyon TL KDV',
+        image: 'assets/comics/rapor-md132026/page-3.png',
+        alt: 'Sayfa 3: 19 Kasım 2024te 3 gün geç ve 3.000 fazla sayaç teslimi, Çin konşimentosu çelişkisi, rutin test ve garanti eksikliğiyle 89.228.241,61 TL ödeme ve 14.848.461,30 TL gümrük KDVsi.',
+        summary:
+          '19 Kasım 2024’te sayaçlar 3 gün geç ve 3.000 fazla geliyor; gecikme cezası unutuluyor! Şartname Çin ürününe kapalı olmasına rağmen Çin konşimentosunda "Elektrik Sayacı" yazıyor. Rutin test ve kaşeli garanti eksik olduğu halde 89,2 milyon TL tam ödeniyor; üstelik KKTC kaydı olmayan firmanın 14.848.461,30 TL’lik gümrük KDV’sini de KIB-TEK üstleniyor!',
+        callout: 'KKTC vergi kaydı olmayan firmanın gümrük KDV’si kurum bütçesinden değil, firmanın alacağından kesilmeliydi.',
+        terms: [
+          {
+            term: 'Konşimento',
+            definition: 'Deniz yoluyla taşınan malların nereden yüklendiğini, cinsini ve miktarını gösteren resmi uluslararası taşıma belgesi.',
+          },
+          {
+            term: 'Gümrük KDV’si',
+            definition: 'Yurt dışından ithal edilen ürünler ülkeye girerken gümrükte ödenen katma değer vergisi.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Fesih, Sıfırlanan Kalkan ve Unutulan Men Bildirimi',
+        image: 'assets/comics/rapor-md132026/page-4.png',
+        alt: 'Sayfa 4: 10 Ocak 2025te 2. sevkiyatın gelmemesi, firmanın konkordato talebi, 14.02.2025 sözleşme feshiyle 220.000 EUR teminatın sıfırlanması ve MİKe 1 yıl men bildirimi yapılmaması.',
+        summary:
+          '2. sevkiyat gelmeyince KIB-TEK ihtar gönderiyor; firma ise varlıklarına el konulduğunu ve konkordato tedbirini öne sürüyor. 14.02.2025’te sözleşme feshediliyor ama 84.930,30 EUR gecikme cezası önce firmadan istenmek yerine teminattan düşülünce 220.000 EUR kalkan tamamen sıfırlanıyor! Üstelik zorunlu 1 yıl ihalelerden men bildirimi de MİK’e gönderilmiyor.',
+        callout: 'Zarar-ziyan hesabı yapılmadı ve Merkezi İhale Komisyonu’na (MİK) zorunlu men bildirimi iletilmedi.',
+        terms: [
+          {
+            term: 'Konkordato',
+            definition: 'Borçlarını ödemekte zorlanan bir şirketin mahkeme koruması altında borçlarını yeniden yapılandırması süreci.',
+          },
+          {
+            term: 'İhalelerden Men',
+            definition: 'Sözleşmesini ihlal eden bir firmanın belirli bir süre (ör. 1 yıl) yeni devlet ihalelerine katılmasının yasaklanması.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Teminatsız 20.000 Sayaç ve Hukuk Dairesi Süreci',
+        image: 'assets/comics/rapor-md132026/page-5.png',
+        alt: 'Sayfa 5: 28.11.2029a kadar 5 yıl garantili 20.000 sayacın 0 EUR teminatla kalması, 41/2019 m. 89(1) kamu zararı tespiti ve 19 Haziran 2026 tarihli MD 13/2026 raporundaki 6 bulgunun KKTC Hukuk Dairesine iletilmesi.',
+        summary:
+          'Teslim alınan 20.000 sayaç 2029’a kadar 5 yıl garantili ama arızalanırlarsa KIB-TEK’i koruyacak tek bir Euro teminat kalmadı! Kurum sonraki ihalede fiyatın düştüğünü savunsa da Sayıştay, 3.6 (KDV) ve 3.12 (Teminat/Fesih) bulgularını 41/2019 m. 89(1) kapsamında Kamu Zararı saydı. 19 Haziran 2026 tarihli MD 13/2026 raporundaki 6 bulgu artık KKTC Hukuk Dairesi’nde!',
+        callout: 'Esnetilen her kural kalkanı eritti: 6 denetim bulgusu resmen KKTC Hukuk Dairesi’ne sevk edildi.',
+        terms: [
+          {
+            term: 'Garanti Teminatı',
+            definition: 'Teslim edilen ürünlerin garanti süresi (5 yıl) boyunca arızalanması durumunda kurumu maddi kayıptan koruyan güvence tutarı.',
+          },
+          {
+            term: 'Kamu Zararı (41/2019 m. 89/1)',
+            definition: 'Mevzuata aykırı karar veya ihmal sonucu kamu kaynağının kayba uğratılması ya da kurumun güvencesiz bırakılması.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: 'KIB-TEK’in 14.848.461,30 TL’lik gümrük KDV’sini kendisinin ödemesi neden bulgu konusu oldu?',
+        options: [
+          'KDV oranı yanlış hesaplandığı için.',
+          'KKTC’de vergi/şirket kaydı olmayan firmanın KDV’si kurum bütçesinden değil, firmanın alacağından kesilmeliydi.',
+          'Sayaçlar tamamen vergiden muaftı.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Kayıtlı olmayan firmanın gümrük KDV’si kendi alacağından kesilmediği için bu kalem Sayıştay tarafından Kamu Zararı sayıldı.',
+      },
+      {
+        question: '14.02.2025’teki sözleşme feshinden sonra 20.000 sayacın 5 yıllık garanti kalkanı neden 0 Euro’ya düştü?',
+        options: [
+          'Sayaçların garanti süresi 1 aya indirildiği için.',
+          'Gecikme cezası önce firmadan istenmek yerine doğrudan 220.000 Euro’luk teminattan düşülünce kalkan tamamen sıfırlandı.',
+          'Banka teminat mektubu kaybolduğu için.',
+        ],
+        correctIndex: 1,
+        explanation: 'Harika! 84.930,30 EUR ceza ve 135.069,70 EUR fesih el koymasıyla 220.000 EUR kalkan tamamen eridi ve 20.000 sayaç 2029’a kadar teminatsız kaldı.',
+      },
+      {
+        question: 'Sayıştay MD 13/2026 raporunu tamamladığında 6 bulguyla ilgili ne yaptı?',
+        options: [
+          'Dosyayı KKTC Hukuk Dairesi’ne bildirdi.',
+          'Yeni ihalede fiyat düştüğü için tüm bulguları kapattı.',
+          'Sadece gelecek yıl için tavsiye notu yazdı.',
+        ],
+        correctIndex: 0,
+        explanation: 'Tam isabet! 3.6 (KDV) ve 3.12 (Teminat/Fesih) bulguları Kamu Zararı sayılarak toplam 6 bulgu KKTC Hukuk Dairesi’ne iletildi.',
+      },
+    ],
+  },
 ];
