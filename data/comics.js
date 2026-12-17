@@ -14,7 +14,8 @@ export const COMIC_BOOKS = [
     title: 'Kayıp 315.300 Doların İzinde',
     subtitle: 'Bir kamu şirketi neden birden zarar etti? Römorkör faturalarının peşindeki iki denetçinin hikâyesi.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-012026/page-1.png',
+    coverImage: 'assets/comics/rapor-012026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-012026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Denizcilik', 'Kamu Zararı', 'Tüzük İhlali'],
     keyMetrics: [
@@ -27,7 +28,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Bilançodaki Sürpriz Düşüş',
-        image: 'assets/comics/rapor-012026/page-1.png',
+        image: 'assets/comics/rapor-012026/page-1.webp',
         alt: 'Sayfa 1: Genç ve kıdemli Sayıştay denetçisi K.T. Kıyı Emniyeti şirketinin 2023 zararını ve römorkör faturalarını inceliyor.',
         summary:
           '2021 ve 2022 yıllarını kârla kapatan K.T. Kıyı Emniyeti, 2023’te aniden 3,88 milyon TL zarar açıklıyor. İki denetçi faturaları açınca gemi manevra saatleri ile kesilen tutarların uyuşmadığını fark ediyor.',
@@ -50,7 +51,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: '1. Bulgu: Eksik Kesilen Faturalar',
-        image: 'assets/comics/rapor-012026/page-2.png',
+        image: 'assets/comics/rapor-012026/page-2.webp',
         alt: 'Sayfa 2: Bir saati aşan manevralar ve yolda geçen sürenin faturaya eksik yazılmasıyla oluşan 107.400 dolarlık kayıp anlatılıyor.',
         summary:
           'Tüzük, 1 saati aşan manevraların ve yolda geçen sürenin tam ücretlendirilmesini emrediyor. Ancak eski yönetim kendi yorumuyla sabit ücret almış. Sonuç: 3 yılda tam 107.400 dolar eksik tahsilat!',
@@ -69,7 +70,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: '2. Bulgu: Römorkörsüz Yanaşan Gemiler',
-        image: 'assets/comics/rapor-012026/page-3.png',
+        image: 'assets/comics/rapor-012026/page-3.webp',
         alt: 'Sayfa 3: Kalecik Akaryakıt, Alçı-Çimento ve Teknecik Santrali tesislerindeki zorunlu römorkör kuralı ve 3.500 Groston muafiyet hatası.',
         summary:
           'Kalecik Akaryakıt, Alçı-Çimento ve Teknecik Santrali gibi kritik tesislere gelen her gemi boyutuna bakılmaksızın römorkör almak zorunda. Fakat Limanlar Dairesi kayıtları incelenince 3.500 Groston altındaki gemilerin yasadışı biçimde muaf tutulduğu ortaya çıkıyor.',
@@ -88,7 +89,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Çapraz Kontrol ve 315.300 Dolarlık Fatura',
-        image: 'assets/comics/rapor-012026/page-4.png',
+        image: 'assets/comics/rapor-012026/page-4.webp',
         alt: 'Sayfa 4: 90 geminin 180 seferine römorkör çağrılmadığı, güvenlik riski ve toplam 315.300 dolarlık kamu zararı hesaplanıyor.',
         summary:
           'Yalnızca 2023’te 90 geminin tam 180 seferine römorkör çağrılmamış! Bu durum sadece 207.900 dolarlık ek gelir kaybı yaratmakla kalmıyor; akaryakıt ve enerji tesislerinde can ve mal güvenliğini de riske atıyor.',
@@ -107,7 +108,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Final Raporu ve Savcılık Süreci',
-        image: 'assets/comics/rapor-012026/page-5.png',
+        image: 'assets/comics/rapor-012026/page-5.webp',
         alt: 'Sayfa 5: Taslak rapora cevap verilmemesi üzerine final raporuna Kamu Zararı mührü vuruluyor ve KKTC Hukuk Dairesine bildiriliyor.',
         summary:
           'Taslak rapor 14.11.2025’te kuruma gönderiliyor ama süre dolmasına rağmen tek bir yorum bile gelmiyor. Sayıştay, 41/2019 sayılı Yasa uyarınca "Kamu Zararı" tespiti yapıp dosyayı KKTC Hukuk Dairesi’ne (Savcılık) teslim ediyor.',
@@ -172,7 +173,8 @@ export const COMIC_BOOKS = [
     title: 'Milyonluk Müze Turnikeleri Neden Hiç Çalışmadı?',
     subtitle: 'Altı yıl boyunca tek bilet bile kesmeyen bilet makineleri, kayıp demirbaş kayıtları ve açık havada çürüyen milyonluk sistemin hikâyesi.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md212026/page-1.png',
+    coverImage: 'assets/comics/rapor-md212026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md212026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Kültürel Miras', 'Kamu İhalesi', 'Demirbaş & Altyapı'],
     keyMetrics: [
@@ -187,7 +189,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Toza Terk Edilen Bilet Makineleri',
-        image: 'assets/comics/rapor-md212026/page-1.png',
+        image: 'assets/comics/rapor-md212026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Denetçisi Buket Alioğlu Özgürlü, Lefkoşa Lüzinyan Evinde envanterde görünmeyen ve 6 yıldır çalışmayan 1.367.055,36 TL değerindeki müze turnike ve bilet makinelerini inceliyor.',
         summary:
           'Lefkoşa Lüzinyan Evi’nde yapılan denetimde, envanter listesinde bile görünmeyen bilet makineleri ve turnikeler bulunuyor. 2020 yılında tüm müzeler için KDV dahil 1.367.055,36 TL ödenmiş ama 6 yıldır tek bir bilet bile kesilmemiş!',
@@ -206,7 +208,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Kayıtsız Cihazlar ve Amaç Dışı Kullanım',
-        image: 'assets/comics/rapor-md212026/page-2.png',
+        image: 'assets/comics/rapor-md212026/page-2.webp',
         alt: 'Sayfa 2: Eski Eserler ve Müzeler Dairesi Müdürü Emine Hilkat ile görüşme, demirbaş defterindeki eksik kayıtlar ve bilet bilgisayarının ofis PCsi olarak kullanılması.',
         summary:
           'Cihazlar dört bölgeye tutanakla gönderilmiş ama Daire’nin kendi demirbaş defterine hiç yazılmamış. Kayıt olmayınca takip de kopmuş: Taş Eserler Müzesi’nin bilet bilgisayarı bile Restorasyon Laboratuvarı’nda ofis bilgisayarına dönüşmüş!',
@@ -225,7 +227,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Altyapı Hazırlanmadan Açılan İhale',
-        image: 'assets/comics/rapor-md212026/page-3.png',
+        image: 'assets/comics/rapor-md212026/page-3.webp',
         alt: 'Sayfa 3: Teknik sorumlu Ahmet Ercan, 409/2019 sayılı kamu ihalesinin elektrik ve internet altyapısı olmadan açıldığını, Girne Kalesindeki iki sunucunun boş yattığını ve 5 müdür değiştiğini anlatıyor.',
         summary:
           'Projenin teknik sorumlusu durumu tek cümleyle özetliyor: "Elektriği, interneti olmayan eve akıllı televizyon almak gibiydi." 409/2019 sayılı ihale altyapı ve restorasyonlar bitmeden açılmış; iki ana sunucu Girne Kalesi’nde boş yatarken 2019–2026 arasında 5 müdür değişmiş.',
@@ -244,7 +246,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Güneş ve Yağmur Altında Çürüyen Turnikeler',
-        image: 'assets/comics/rapor-md212026/page-4.png',
+        image: 'assets/comics/rapor-md212026/page-4.webp',
         alt: 'Sayfa 4: Restorasyon biriminin tarihi taşlara zarar vermesin diye koruyucu tenteye izin vermemesi sonucu yaz güneşi ve kış yağmurunda paslanıp arızalanan dış mekan turnikeleri.',
         summary:
           'İhale şartnamesi dışarıdaki turnikeler için koruyucu tente istiyordu; ancak restorasyon birimi tarihi taşlara zarar vermesin diye izin vermedi. Korunaksız kalan milyonluk sistem yaz sıcağında kavruldu, kış yağmurunda su aldı ve 2024’te tamamen çürüdü.',
@@ -263,7 +265,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Kamu Zararı ve Hukuk Dairesi Süreci',
-        image: 'assets/comics/rapor-md212026/page-5.png',
+        image: 'assets/comics/rapor-md212026/page-5.webp',
         alt: 'Sayfa 5: 41/2019 Sayılı Yasa Madde 89/1 kapsamında kamu zararı tespiti, üç soruda özet ve dosyanın KKTC Hukuk Dairesine iletilmesi.',
         summary:
           'Sayıştay, 41/2019 sayılı Yasa Madde 89/1 uyarınca 1.367.055,36 TL’lik harcamanın amacına ulaşmadığını ve kamu zararı doğduğunu tespit ediyor. Daire demirbaş kayıtlarını düzeltecek; sorumlular hakkındaki son kararı KKTC Hukuk Dairesi verecek.',
@@ -326,7 +328,8 @@ export const COMIC_BOOKS = [
     title: 'Tek Bir Parantezle Aşılan Yasa',
     subtitle: 'Devlet Kefaleti ve zorunlu komite raporu olmadan kullandırılan 90 milyon TL’lik dev kredilerin perde arkası.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md42026/page-1.png',
+    coverImage: 'assets/comics/rapor-md42026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md42026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Bankacılık', 'Devlet Kefaleti', 'Bütçe Yasası'],
     keyMetrics: [
@@ -341,7 +344,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Alarm Veren İki Dev Kredi Dosyası',
-        image: 'assets/comics/rapor-md42026/page-1.png',
+        image: 'assets/comics/rapor-md42026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Denetçisi Numan Önder, KKTC Kalkınma Bankasının 2023 hesaplarını incelerken SÜTEK ve TÜK kredi dosyalarında Durum Tespit Raporu ve Devlet Garantisi eksik olduğunu fark ediyor.',
         summary:
           'Sayıştay Denetçisi Numan Önder, KKTC Kalkınma Bankası’nın 2023 hesaplarını incelerken SÜTEK ve TÜK’e verilen iki dev kredi dosyasında alarm veren eksikler buluyor: Milyonlarca lira verilmeden önce zorunlu olan Durum Tespit Raporu ve devlet garantisi kilitleri bomboş!',
@@ -360,7 +363,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Devlet Kefaleti Şartı ve Bütçe Sınırı',
-        image: 'assets/comics/rapor-md42026/page-2.png',
+        image: 'assets/comics/rapor-md42026/page-2.webp',
         alt: 'Sayfa 2: 2 Nisan 2020de SÜTEKe rapor olmadan verilen 20 milyon TL kredi, 18 Mayıs 2021 Bakanlar Kurulu kararında devlet kefaleti olmaması ve 1 Haziran 2021 Banka Yönetim Kurulu şartı.',
         summary:
           '2 Nisan 2020’de SÜTEK’e ilk 20 milyon TL kredi, zorunlu Durum Tespit Raporu olmadan verilmiş. 18 Mayıs 2021’de Bakanlar Kurulu yeni kredi kararları almış ama Devlet Kefaleti vermemiş. 1 Haziran 2021’de Banka Yönetim Kurulu ise mutlaka Devlet Kefaleti alınmasını şart koşmuş.',
@@ -379,7 +382,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Tek Bir Parantezle Kırılan Kilit',
-        image: 'assets/comics/rapor-md42026/page-3.png',
+        image: 'assets/comics/rapor-md42026/page-3.webp',
         alt: 'Sayfa 3: 4 Haziran 2021de Genel Müdürlük talimatına eklenen parantez, tek bakan imzalı kefaletname ve temlikname ile SÜTEKe 20 milyon TL ve TÜKe 50 milyon TL kredi kullandırılması.',
         summary:
           '4 Haziran 2021’de Banka Genel Müdürlüğü, birimlere giden talimata kritik bir parantez ekliyor: Bakanlar Kurulu kararı yerine, tek bir bakanın imzaladığı "kefaletname ve temlikname" yazıları kabul ediliyor. Böylece SÜTEK’e 20 milyon TL, TÜK’e 50 milyon TL daha komite raporu olmadan veriliyor!',
@@ -398,7 +401,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Savunma ve Cevapsız Kalan Taslak Rapor',
-        image: 'assets/comics/rapor-md42026/page-4.png',
+        image: 'assets/comics/rapor-md42026/page-4.webp',
         alt: 'Sayfa 4: 11 Temmuz 2025 Sayıştay sorusu, 8 Ağustos 2025 Genel Müdür Babalikinin Bütçe Yasasını incelemedik savunması ve 10 Kasım 2025 Taslak Raporuna yanıt gelmemesi.',
         summary:
           'Sayıştay 11 Temmuz 2025’te yazılı açıklama istiyor. Genel Müdür Babaliki, "Bakanlar Kurulu kararı varken yasanın dikkate alındığını düşündük, bu yüzden Bütçe Yasasını incelemedik" diye savunma yapıyor. 10 Kasım 2025’te gönderilen Taslak Rapor’a ise Banka müdürlüğünden tek kelime yanıt bile gelmiyor.',
@@ -417,7 +420,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Üç Yasal İhlal ve Hukuk Dairesine Sevk',
-        image: 'assets/comics/rapor-md42026/page-5.png',
+        image: 'assets/comics/rapor-md42026/page-5.webp',
         alt: 'Sayfa 5: 45/2011 sayılı Yasa Md. 10/1, Krediler Tüzüğü Md. 8 ve 2021 Bütçe Yasası Md. 18 ihlalleri ile 2 Mart 2026da Bulgu 7.1.1in KKTC Hukuk Dairesine sevk edilmesi.',
         summary:
           'Sayıştay 3 ayrı yasal ihlali kesinleştiriyor: Tek bakan yazısı Devlet Kefaleti sayılmaz (45/2011 Md. 10/1), komite raporu olmadan kredi verilemez (Krediler Tüzüğü Md. 8) ve borçlanmalar 2021 Bütçe Yasası Md. 18’e aykırıdır. 2 Mart 2026’da Bulgu 7.1.1 yasallık onayından hariç tutulup KKTC Hukuk Dairesi’ne sevk ediliyor.',
@@ -476,7 +479,8 @@ export const COMIC_BOOKS = [
     title: '20 Yıl Tek Taş Onarılmayan Tarihi Harup Ambarı',
     subtitle: 'Deniz kenarındaki tarihi devlet mirası, projesiz ve teminatsız komik kiralarla nasıl 20 yıl aynı şirkette kaldı?',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md192026/page-1.png',
+    coverImage: 'assets/comics/rapor-md192026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md192026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Tarihi Miras', 'Kamu İhalesi', 'Teminat & Kira'],
     keyMetrics: [
@@ -491,7 +495,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Halkın Mirası ve Üç Altın Kural',
-        image: 'assets/comics/rapor-md192026/page-1.png',
+        image: 'assets/comics/rapor-md192026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Kıdemli Denetçisi Hüseyin Özgit, Esentepe sahilindeki koruma altındaki tarihi Harup Ambarı için gereken üç temel kuralı (Onaylı Plan, Güvence Parası, Açık Yarış) anlatıyor.',
         summary:
           'Esentepe sahilindeki koruma altındaki tarihi Harup Ambarı, 20 yıl boyunca aynı şirkete kiralanmış ama tek bir taşı bile onarılmamış! Sayıştay Kıdemli Denetçisi Hüseyin Özgit, kamu mirasını koruyan 3 basit kuralı hatırlatıyor: Onaylı Plan, Güvence Parası ve Açık Yarış (İhale).',
@@ -510,7 +514,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Projesiz İmza ve Aylık 20 YTL Kira',
-        image: 'assets/comics/rapor-md192026/page-2.png',
+        image: 'assets/comics/rapor-md192026/page-2.webp',
         alt: 'Sayfa 2: 16.11.2007de Müdür Fuat Azimlinin komisyon kararını değiştirip onaylı proje olmadan aylık 20 YTLye sözleşme imzalaması ve 2007-2012 arasında tek çivi çakılmaması.',
         summary:
           '16.11.2007’de dönemin Müdürü Fuat Azimli, Kira Komisyonu’nun "proje onaylanırsa sadece restoran" kararını değiştirip projeyi beklemeden imzayı atıyor. Uzman onaylı çizim ve masraf listesi olmadan aylık kira sadece 20 YTL oluyor. 2007–2012 arası 5 yıl geçiyor, tek bir çivi bile çakılmıyor!',
@@ -529,7 +533,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Mahkeme Ara Emri ve Teminatsız Sözleşme',
-        image: 'assets/comics/rapor-md192026/page-3.png',
+        image: 'assets/comics/rapor-md192026/page-3.webp',
         alt: 'Sayfa 3: 2013te şirketin ara emri alması, 01.04.2014te Emine Pillinin aylık 100 YTL sözleşmesinde onaylı proje ve banka teminat mektubu alınmaması.',
         summary:
           '2013’te sözleşmesi biten şirket dava açıp mahkemeden "başkasına kiralanamaz" ara emri alıyor. 01.04.2014’te yeni müdür butik moteli reddedip aylık 100 YTL’ye sadece restoran-havuz sözleşmesi yapıyor; ancak yine onaylı proje ve Banka Teminat Mektubu alınmıyor. Teminat olmayınca şirket iş yapmasa da hiçbir şey kaybetmiyor!',
@@ -548,7 +552,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Arşive Kilitlenen Savcılık Uyarısı',
-        image: 'assets/comics/rapor-md192026/page-4.png',
+        image: 'assets/comics/rapor-md192026/page-4.webp',
         alt: 'Sayfa 4: 15 Kasım 2016 Kamu İhale Yasası, 25.09.2017 Hukuk Dairesinin ihalesiz kiralama yapılamaz uyarısının arşive gizlenmesi ve 13.12.2018de aylık 200 TLye 10 yıllık imza.',
         summary:
           '15 Kasım 2016’da yeni Kamu İhale Yasası yürürlüğe giriyor. Hukuk Dairesi 25.09.2017’de net bir uyarı gönderiyor: "15.11.2016 sonrası ihalesiz kiralama yapılamaz!" Ancak Müdür bu yazıyı komisyona göstermeyip arşive kilitliyor. 13.12.2018’de ihalesiz ve sıfır teminatla, aylık 200 TL’ye tam 10 yıllık imza atılıyor!',
@@ -567,7 +571,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Mühürlenen Rapor ve Savcılık Süreci',
-        image: 'assets/comics/rapor-md192026/page-5.png',
+        image: 'assets/comics/rapor-md192026/page-5.webp',
         alt: 'Sayfa 5: 21.03.2019da proje onaylansa da şirketin başlamaması, üç büyük usulsüzlük özeti ve 27 Ekim 2026da MD 19/2026 raporunun KKTC Hukuk Dairesine teslim edilmesi.',
         summary:
           '21.03.2019’da proje sonunda onaylansa da şirket yine işe başlamıyor; sonraki yöneticiler de sözleşmeyi feshetmiyor. 27 Ekim 2026’da MD 19/2026 sayılı Sayıştay raporu mühürleniyor ve usulsüzlük dosyaları KKTC Hukuk Dairesi’ne teslim ediliyor: Ya yüksek teminatla restorasyon hemen başlasın ya da sözleşme bitsin!',
@@ -626,7 +630,8 @@ export const COMIC_BOOKS = [
     title: 'Zamanında Takip Edilmeyen Eski Haber Borçları',
     subtitle: 'Yıllarca bekletilen abone faturaları zamanaşımı, tasfiye ve ulaşılamayan adresler yüzünden nasıl tahsil edilemez hale geldi?',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md62026/page-1.png',
+    coverImage: 'assets/comics/rapor-md62026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md62026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Kamu Alacakları', 'Zamanaşımı', 'Medya & Ajans'],
     keyMetrics: [
@@ -641,7 +646,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Eski Dosyalar Yeniden Masada',
-        image: 'assets/comics/rapor-md62026/page-1.png',
+        image: 'assets/comics/rapor-md62026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Uzman Denetçisi Dr. Feray Türker Yüksekbaş ve T.A.K. muhasebe görevlisi, 2008, 2009 ve 2013 yıllarından kalan ödenmemiş abone alacaklarını inceliyor.',
         summary:
           '2009 yılında yerel basına haber hizmeti ücretsiz hale gelse de 2008, 2009 ve 2013 yıllarından kalan borçlar hâlâ kapanmamış! 2019 raporu sonrası 184.107,41 TL’lik alacağın çoğu tahsil edilmiş, ancak geriye kalan yüksek riskli dosyalar 2023 hesabında hâlâ açık görünüyor.',
@@ -660,7 +665,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Geç Kalınınca Kapanan Hukuk Yolu',
-        image: 'assets/comics/rapor-md62026/page-2.png',
+        image: 'assets/comics/rapor-md62026/page-2.webp',
         alt: 'Sayfa 2: Havadis Gazetesine açılan davanın 31.03.2023te zamanaşımından reddedilmesi ve Akdeniz TVnin 05.10.2015te tasfiye edilip kapanması.',
         summary:
           'Ödenmeyen borçları mahkemeyle almak neden mümkün olmadı? Çünkü geç kalınınca hukuk yolu da kapanıyor! Havadis Gazetesi’ne dava geç açıldığı için mahkeme 31.03.2023’te zamanaşımından davayı reddetti; Akdeniz TV ise 05.10.2015’te tasfiye edilip kapandığı için ortada muhatap kalmadı.',
@@ -679,7 +684,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Adres Yoksa Tebligat da Yok',
-        image: 'assets/comics/rapor-md62026/page-3.png',
+        image: 'assets/comics/rapor-md62026/page-3.webp',
         alt: 'Sayfa 3: Ortam Gazetesinin 962,80 TL ve ART Yayıncılığın 1.925,60 TL açık borçları, faaliyet izi bulunamadığı için tebligat yapılamaması.',
         summary:
           'Kayıtlarda açık duran iki yerel dosya daha var: Ortam Gazetesi (962,80 TL) ve ART Yayıncılık (1.925,60 TL). Her iki şirket de yıllardır fiilen faaliyette değil; ART en son 2011’de zarar bildirip 2012’de GSM kulelerini satmış. Geçerli adres olmadığı için resmi tebligat yapılamıyor ve dava açılamıyor.',
@@ -698,7 +703,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Tahran’a Uzanan 4.500 Dolarlık Dosya',
-        image: 'assets/comics/rapor-md62026/page-4.png',
+        image: 'assets/comics/rapor-md62026/page-4.webp',
         alt: 'Sayfa 4: Tahran merkezli I.R.N.A. haber ajansının 4.500 USD borcu, 2013 sonunda hizmetin kesilmesi ve yurt dışı takibin zorluğu.',
         summary:
           'Yurt dışından kalan tek yüksek riskli dosya ise Tahran merkezli İran haber ajansı I.R.N.A.’nın 4.500,00 USD tutarındaki borcu. T.A.K., devletin sesini dış dünyada duyurmak için bir süre ödemesiz yayın vermiş, tahsilat olmayınca 2013 sonunda hizmeti kesmiş. Merkez yurt dışında olunca hukuki takip çıkmaza girmiş.',
@@ -717,7 +722,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: '48/1977 Sayılı Yasa ile Resmi Takip Çağrısı',
-        image: 'assets/comics/rapor-md62026/page-5.png',
+        image: 'assets/comics/rapor-md62026/page-5.webp',
         alt: 'Sayfa 5: 17 Mart 2026 tarihli MD 6/2026 Sayıştay Denetim Raporu, 48/1977 sayılı Kamu Alacakları Tahsili Usulü Yasası kapsamında takip çağrısı ve düzenli fatura takibi sözü.',
         summary:
           '17 Mart 2026 tarihli MD 6/2026 Sayıştay Raporu net bir yol çiziyor: Açık kalan Ortam Gazetesi (962,80 TL), ART Yayıncılık (1.925,60 TL) ve I.R.N.A. (4.500 USD) dosyaları için borçlularla yeniden temas kurulmalı ve 48/1977 sayılı Yasa kapsamında resmi takip yürütülmeli!',
@@ -772,7 +777,8 @@ export const COMIC_BOOKS = [
     title: 'Acil İlaç Alımlarında Aşılan 69,7 Milyon TL’lik Tavan',
     subtitle: 'Doğrudan alım sınırını aşan 20 dev ödeme, eksik hasta belgeleri ve teklifle faturası uyuşmayan kanser ilacı dosyaları.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md102026/page-1.png',
+    coverImage: 'assets/comics/rapor-md102026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md102026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Sağlık', 'Doğrudan Alım', 'İç Kontrol'],
     keyMetrics: [
@@ -787,7 +793,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: '20 Ödemede Aşılan Yasal Tavan',
-        image: 'assets/comics/rapor-md102026/page-1.png',
+        image: 'assets/comics/rapor-md102026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Denetçileri Meliha Ekinci ve Mert Latifoğlu, İlaç ve Eczacılık Dairesinin 2024 yılında 2.021.800 TL doğrudan alım sınırını aşan 20 ödemede toplam 69.749.736,45 TL ödediğini tespit ediyor.',
         summary:
           'Acil ilaç ihtiyaçlarında ihale beklenmeden "Doğrudan Alım" yapılabilir; ancak 20/2016 Kamu İhale Yasası’na göre yasal tavan brüt asgari ücretin 50 katıdır (Aralık 2024’te 2.021.800 TL). İlaç ve Eczacılık Dairesi tam 20 ödemede bu sınırı aşarak KDV dahil 69.749.736,45 TL ödeme yapmış!',
@@ -806,7 +812,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Bakanlık Savunması ve Eksik Hasta Ekleri',
-        image: 'assets/comics/rapor-md102026/page-2.png',
+        image: 'assets/comics/rapor-md102026/page-2.webp',
         alt: 'Sayfa 2: Sağlık Bakanlığı Müsteşarı Doç. Dr. Düriye Deren Oygarın 04.08.2025 tarihli savunması, hastaların tek faturada birleştirilmesi ve bazı dosyalarda hasta listesi ile doktor yazısının eksik çıkması.',
         summary:
           'Sağlık Bakanlığı Müsteşarı, ilaçların hastaya özel ve alternatifsiz kanser ilaçları olduğunu, tedaviler aksamasın diye çok sayıda hastanın tek faturada birleştirildiğini savunuyor. Fakat denetçiler dosyaları inceleyince limiti aşmayan bazı kanser alımlarında bile hasta listesi veya doktor yazısı olmadığını fark ediyor!',
@@ -825,7 +831,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Kalemle Değiştirilen Adet ve Farklı Firmalar',
-        image: 'assets/comics/rapor-md102026/page-3.png',
+        image: 'assets/comics/rapor-md102026/page-3.webp',
         alt: 'Sayfa 3: 24.12.2024 tarihli Keytruda 100 mg/4 ml alımında 60 adetin kalemle çizilip 100 yapılması ve teklif Tıp-Medden gelirken faturanın Medicellden kesilmesi.',
         summary:
           'Asıl şaşırtıcı çelişki teklif ve faturalarda ortaya çıkıyor: 24.12.2024 tarihli Keytruda alımında 60 adet kalemle çizilip 100 yapılmış! Üstelik teklif Tıp-Med’den (60 adet) alınırken fatura Medicell’den (100 adet) kesilmiş. 622299, 651840 ve 663963 numaralı büyük ödemelerde de firma isimleri uyuşmuyor.',
@@ -844,7 +850,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Ortak Hissedar Olması Riski Ortadan Kaldırmaz',
-        image: 'assets/comics/rapor-md102026/page-4.png',
+        image: 'assets/comics/rapor-md102026/page-4.webp',
         alt: 'Sayfa 4: Daire Müdürü Özlem Keskinoğlunun iki şirketin ortak hissedarı olduğunu belirtmesi ve denetçilerin bunun ciddi bir iç kontrol riski ve ihale mevzuatı ihlali olduğunu vurgulaması.',
         summary:
           'İlaç ve Eczacılık Dairesi Müdürü, iki şirketin ortak hissedarı olduğu için karışıklık yaşandığını söyleyip firmaları uyardıklarını belirtiyor. Denetçiler ise net: Ortak sahip olması durumu kurtarmaz! Teklifteki adet ve firma adıyla fatura tutmazsa kamu kaynağı şeffaf biçimde denetlenemez.',
@@ -863,7 +869,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Öneri 8.2: Acil Sağlıkta Bile Şeffaflık Şart',
-        image: 'assets/comics/rapor-md102026/page-5.png',
+        image: 'assets/comics/rapor-md102026/page-5.webp',
         alt: 'Sayfa 5: 05 Mayıs 2026 tarihli MD 10/2026 Sayıştay Denetim Raporu, Yasallık Görüşünde 20 işlemin mevzuata aykırı istisna sayılması ve Öneri 8.2 (Limit Kontrolü, Tam Belge, Teklif = Fatura).',
         summary:
           '05 Mayıs 2026 tarihli MD 10/2026 raporunda bu 20 işlem Yasallık Görüşü’nde mevzuata aykırı istisna sayıldı. Sayıştay’ın Öneri 8.2 kuralı net: Limit aşılmayacak, belgeler tam olacak, teklif ve fatura firması aynı kalacak! Bulgu 7.1.2, 41/2019 md. 89(1) kapsamındaki kamu zararı değerlendirmesine de dahil edildi.',
@@ -922,7 +928,8 @@ export const COMIC_BOOKS = [
     title: '4,3 Milyon Euro’luk Sayaç İhalesinde Eriyen Kalkan',
     subtitle: '34.000 elektrik sayacı ihalesinde esnetilen kurallar, ödenen 14,8 milyon TL KDV ve 20.000 sayacı korumasız bırakan sıfırlanmış teminatın hikâyesi.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md132026/page-1.png',
+    coverImage: 'assets/comics/rapor-md132026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md132026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Enerji & İhale', 'Teminat Kalkanı', 'Kamu Zararı'],
     keyMetrics: [
@@ -937,7 +944,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: '4,3 Milyon Euro’luk İhale ve 220.000 Euro’luk Kalkan',
-        image: 'assets/comics/rapor-md132026/page-1.png',
+        image: 'assets/comics/rapor-md132026/page-1.webp',
         alt: 'Sayfa 1: Sayıştay Denetçisi Elif Biryılmaz Karakaşlı ve KIB-TEK Genel Müdürü Dalman Aydın; 34.000 elektrik sayacı için 4.346.740 Euro ihale, 220.000 EUR kesin teminat kalkanı ve Eylül 2024 tayfunu.',
         summary:
           'KIB-TEK, 17 Temmuz 2024’te 34.000 elektrik sayacı için 4.346.740 Euro’luk dev bir sözleşme imzalıyor. İş yarım kalırsa veya sayaçlar 5 yıl içinde bozulursa kurumu koruyacak 220.000 Euro’luk Kesin Teminat Mektubu masada. Ancak Eylül 2024’te Uzak Doğu’dan gelen bir tayfun tüm kuralları sarsıyor!',
@@ -956,7 +963,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: '8 Günlük Tayfun, 30 Günlük Ek Süre',
-        image: 'assets/comics/rapor-md132026/page-2.png',
+        image: 'assets/comics/rapor-md132026/page-2.webp',
         alt: 'Sayfa 2: Bebinca Tayfunu nedeniyle 8 günlük gemi gecikmesi, tarihsiz ve 21. güne taşmış dilekçe, sözlü bildirimle verilen 30 gün ek süre ve uzatılmayan 220.000 EUR teminat.',
         summary:
           'Bebinca Tayfunu gemiyi 8 gün geciktiriyor. Mücbir sebep sayılması için 20 gün içinde yazılı başvuru şartken dilekçe tarihsiz ve 21. güne taşmış! Üstelik 8 günlük gecikmeye sözlü bildirimle tam 30 gün ek süre verilmiş; kabul tarihi kayınca 220.000 Euro’luk teminat süresi de 12.12.2029’a uzatılmamış.',
@@ -975,7 +982,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Eksik Evrakla Tam Ödeme ve 14,8 Milyon TL KDV',
-        image: 'assets/comics/rapor-md132026/page-3.png',
+        image: 'assets/comics/rapor-md132026/page-3.webp',
         alt: 'Sayfa 3: 19 Kasım 2024te 3 gün geç ve 3.000 fazla sayaç teslimi, Çin konşimentosu çelişkisi, rutin test ve garanti eksikliğiyle 89.228.241,61 TL ödeme ve 14.848.461,30 TL gümrük KDVsi.',
         summary:
           '19 Kasım 2024’te sayaçlar 3 gün geç ve 3.000 fazla geliyor; gecikme cezası unutuluyor! Şartname Çin ürününe kapalı olmasına rağmen Çin konşimentosunda "Elektrik Sayacı" yazıyor. Rutin test ve kaşeli garanti eksik olduğu halde 89,2 milyon TL tam ödeniyor; üstelik KKTC kaydı olmayan firmanın 14.848.461,30 TL’lik gümrük KDV’sini de KIB-TEK üstleniyor!',
@@ -994,7 +1001,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Fesih, Sıfırlanan Kalkan ve Unutulan Men Bildirimi',
-        image: 'assets/comics/rapor-md132026/page-4.png',
+        image: 'assets/comics/rapor-md132026/page-4.webp',
         alt: 'Sayfa 4: 10 Ocak 2025te 2. sevkiyatın gelmemesi, firmanın konkordato talebi, 14.02.2025 sözleşme feshiyle 220.000 EUR teminatın sıfırlanması ve MİKe 1 yıl men bildirimi yapılmaması.',
         summary:
           '2. sevkiyat gelmeyince KIB-TEK ihtar gönderiyor; firma ise varlıklarına el konulduğunu ve konkordato tedbirini öne sürüyor. 14.02.2025’te sözleşme feshediliyor ama 84.930,30 EUR gecikme cezası önce firmadan istenmek yerine teminattan düşülünce 220.000 EUR kalkan tamamen sıfırlanıyor! Üstelik zorunlu 1 yıl ihalelerden men bildirimi de MİK’e gönderilmiyor.',
@@ -1013,7 +1020,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: 'Teminatsız 20.000 Sayaç ve Hukuk Dairesi Süreci',
-        image: 'assets/comics/rapor-md132026/page-5.png',
+        image: 'assets/comics/rapor-md132026/page-5.webp',
         alt: 'Sayfa 5: 28.11.2029a kadar 5 yıl garantili 20.000 sayacın 0 EUR teminatla kalması, 41/2019 m. 89(1) kamu zararı tespiti ve 19 Haziran 2026 tarihli MD 13/2026 raporundaki 6 bulgunun KKTC Hukuk Dairesine iletilmesi.',
         summary:
           'Teslim alınan 20.000 sayaç 2029’a kadar 5 yıl garantili ama arızalanırlarsa KIB-TEK’i koruyacak tek bir Euro teminat kalmadı! Kurum sonraki ihalede fiyatın düştüğünü savunsa da Sayıştay, 3.6 (KDV) ve 3.12 (Teminat/Fesih) bulgularını 41/2019 m. 89(1) kapsamında Kamu Zararı saydı. 19 Haziran 2026 tarihli MD 13/2026 raporundaki 6 bulgu artık KKTC Hukuk Dairesi’nde!',
@@ -1072,7 +1079,8 @@ export const COMIC_BOOKS = [
     title: 'Flaş Patlıyor Ama Ceza Neden Kesilmiyor?',
     subtitle: 'Yenilenen trafik kameralarında kopan yazılım zinciri, yenilenmeyen SSL sertifikası ve askıda kalan 600,3 milyon TL’lik cezanın hikâyesi.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-md162026/page-1.png',
+    coverImage: 'assets/comics/rapor-md162026/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md162026/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Trafik & Teknoloji', 'Yazılım Entegrasyonu', 'Kamu Zararı'],
     keyMetrics: [
@@ -1087,7 +1095,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: 'Kopan Yazılım Zinciri',
-        image: 'assets/comics/rapor-md162026/page-1.png',
+        image: 'assets/comics/rapor-md162026/page-1.webp',
         alt: 'Sayfa 1: KKTC yollarında flaş patlatan hız kamerası, Sayıştay Denetçileri Selin Altınoğlu ve Metin Bayraktar; 1. Kamera Fotoğrafı, 2. Arka Ofis Yazılımı, 3. Polis Sistemi zincirinin kopması.',
         summary:
           '2006’dan beri çalışan trafik kameraları 2025’te yenilendi, sürücüler flaş patlayınca ceza geleceğini sanıyor ama tek bir ceza bile kesilmiyor! Çünkü fotoğraf çekmek yetmez: Verinin arka ofis yazılımından polisin puan sistemine akması gerekir; 2023 Protokolü ile değişim yapılırken bu zincir koptu.',
@@ -1106,7 +1114,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: 'Bir SSL Anahtarı Yüzünden Kilitlenen 600,3 Milyon TL',
-        image: 'assets/comics/rapor-md162026/page-2.png',
+        image: 'assets/comics/rapor-md162026/page-2.webp',
         alt: 'Sayfa 2: Eski Gatso kameraları, lisans borcu anlaşmazlığı, 8 Nisan 2025te yıllık SSL sertifikası yenilenmeyince Xilium yazılımının kilitlenmesi ve askıda kalan 600.334.571,18 TL ile 19.918 GKRY cezası.',
         summary:
           'Yeni kameralar gelene kadar eski Gatso kameraları çalışacaktı; ancak lisans borcu anlaşmazlığında Bakanlık ödeme yapmadı. 8 Nisan 2025’te yıllık SSL güvenlik sertifikası yenilenmeyince Xilium yazılımı kilitlendi! Kameralar ihlal çekmeye devam etti ama ceza basılamadı: Tahmini 600.334.571,18 TL ve 19.918 GKRY cezası askıda kaldı!',
@@ -1125,7 +1133,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Törenle Açılan Ama Polise Bağlanmayan Yeni Sistem',
-        image: 'assets/comics/rapor-md162026/page-3.png',
+        image: 'assets/comics/rapor-md162026/page-3.webp',
         alt: 'Sayfa 3: 16 Ocak 2026da törenle devreye alınan 130 sabit kamera, teslim edilmeyen 20 mobil kamera, elektriksiz 6 kamera, Enforcex yazılımının 2000 model polis sistemine bağlanamaması ve 173.986.580 TL test kaybı.',
         summary:
           '130 sabit kamera kurulup 16 Ocak 2026’da törenle devreye alındı (20 mobil kamera teslim edilmedi, 6 kamera elektriksiz). Ancak yeni Enforcex yazılımı, 2000 model polis puan yazılımına ve GKRY araçlarını yakalayan Muhaceret Ağı’na bağlanmıyor! 4,5 aylık testte 173.986.580 TL ceza uçtu; lansmandan sonra da kesilen ceza sıfır!',
@@ -1144,7 +1152,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: 'Gece Körlüğü, Sunucu Krizi ve Atıl Depolar',
-        image: 'assets/comics/rapor-md162026/page-4.png',
+        image: 'assets/comics/rapor-md162026/page-4.webp',
         alt: 'Sayfa 4: Flaşsız kameraların gece çekimlerinde plaka seçilememesi, canlı görüntü sunucusunun 31/2018 KGYS Yasasına aykırı olarak poliste değil Bakanlıkta olması ve depoda atıl eski kameralar.',
         summary:
           'İki büyük sorun daha tespit ediliyor: 1) Flaşsız yeni kameraların siyah-beyaz gece çekimlerinde plaka ve sürücü seçilemiyor; uyarı levhaları eksik. 2) Canlı görüntü sunucusu poliste değil Bakanlıkta — oysa 31/2018 KGYS Yasası polis kontrolünü şart koşuyor! Üstelik teknik inceleme ve demirbaş belgesi yok, eski kameralar depolarda atıl bekliyor.',
@@ -1163,7 +1171,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: '600,3 Milyon TL Kayıp ve Hukuk Dairesine Sevk',
-        image: 'assets/comics/rapor-md162026/page-5.png',
+        image: 'assets/comics/rapor-md162026/page-5.webp',
         alt: 'Sayfa 5: 10.04.2026da 134.486.034,67 TL ödeme, 41/2019 m. 89 Kamu Zararı Şüphesi ile 600,3 milyon TL kayıp ve atıl kameraların 15 Eylül 2026 tarihli MD 16/2026 raporuyla KKTC Hukuk Dairesine taşınması.',
         summary:
           'İki sistem arasındaki kopukluk yüzünden hem eski hem yeni kameralar ceza kesemedi. 10.04.2026’da 134.486.034,67 TL TC finansmanıyla ödendi; tahmini 600,3 milyon TL kayıp ceza ve atıl kameralar ise 41/2019 m. 89 kapsamında Kamu Zararı Şüphesi incelemesi için 15 Eylül 2026 tarihli MD 16/2026 raporuyla KKTC Hukuk Dairesi’ne taşındı.',
@@ -1218,7 +1226,8 @@ export const COMIC_BOOKS = [
     title: 'Denizimiz İhmale Gelmez: Kalecik Fuel Oil Felaketi',
     subtitle: '10 yıl denetlenmeyen boru hattı, olmayan acil müdahale planı ve 13 kilometrelik kıyı şeridini karartan petrol sızıntısının dersi.',
     readingTime: '3 dk',
-    coverImage: 'assets/comics/rapor-kalecik/page-1.png',
+    coverImage: 'assets/comics/rapor-kalecik/page-1.webp',
+    thumbImage: 'assets/comics/rapor-kalecik/thumb.webp',
     accentColor: '#b92b27',
     tags: ['Çevre Denetimi', 'Deniz Kirliliği', 'Kriz Yönetimi'],
     keyMetrics: [
@@ -1233,7 +1242,7 @@ export const COMIC_BOOKS = [
       {
         number: 1,
         title: '10 Yıl Hiç Denetlenmeyen Boru Hattı',
-        image: 'assets/comics/rapor-kalecik/page-1.png',
+        image: 'assets/comics/rapor-kalecik/page-1.webp',
         alt: 'Sayfa 1: Kalecik kıyısında genç gözlemci Deniz, balıkçı Hasan Usta ve denetim uzmanı Serkan; 2003te kurulan ve 10 yıl hiç denetlenmeyen akaryakıt boru hattı ile 11 Temmuz 2013te sızıntı yapan izinsiz yedek hat.',
         summary:
           'KKTC’nin 396 km’lik kıyı şeridi turizm, balıkçılık ve içme suyu için hayati önem taşıyor. Ancak Kalecik’te 2003’te kurulan ilk akaryakıt boru hattı tam 10 yıl hiç denetlenmemiş! Onay beklenmeden kurulan yedek hat 11 Temmuz 2013’te sızıntı yapınca, 12 Temmuz saat 15.00’te tekrar bu kontrolsüz eski hatta dönülmüş.',
@@ -1252,7 +1261,7 @@ export const COMIC_BOOKS = [
       {
         number: 2,
         title: '15 Temmuz 23.43: Kopan Hat ve Olmayan Plan',
-        image: 'assets/comics/rapor-kalecik/page-2.png',
+        image: 'assets/comics/rapor-kalecik/page-2.webp',
         alt: 'Sayfa 2: 15 Temmuz 2013 saat 23.43te M/T İsmail Kaptanoğlu tankerinden tahliye sürerken boru bağlantısının kopması, acil müdahale planı olmaması ve kurumların geç haber alması.',
         summary:
           '15 Temmuz 2013 saat 23.43’te M/T İsmail Kaptanoğlu tankerinden tahliye sürerken esnek ve çelik bağlantı kopuyor! Koyu ve yapışkan fuel oil denize yayılırken ne Aksa Enerji’nin ne de Kalecik bölgesinin bir Acil Müdahale Planı var. İskele Polisi, Çevre Koruma Dairesi ve Sahil Güvenlik kazayı çok geç öğreniyor; yetkili kurum bile belirsiz!',
@@ -1271,7 +1280,7 @@ export const COMIC_BOOKS = [
       {
         number: 3,
         title: 'Koca Gece Akan Yakıt ve Yetersiz Ekipman',
-        image: 'assets/comics/rapor-kalecik/page-3.png',
+        image: 'assets/comics/rapor-kalecik/page-3.webp',
         alt: 'Sayfa 3: Müdahalenin ancak sabah 05.00te başlaması, K.T. Kıyı Emniyetinden 400 m ve Güney Kıbrıstan 600 m bariyer alınması, Martı Ltd. temizlik ekibinin 2 gün sonra ulaşması ve 100-200 ton tartışması.',
         summary:
           'Yetki karmaşası ve plansızlık yüzünden müdahale ancak sabah 05.00’te başlıyor — fuel oil koca gece denize akıyor! Eldeki ekipman yetersiz kalınca K.T. Kıyı Emniyeti’nden 400 m, Güney Kıbrıs’tan Ticaret Odası eliyle 600 m bariyer alınıyor. Türkiye’den çağrılan uzman temizlik ekibi (Martı Ltd.) ise ancak 2 gün sonra ulaşabiliyor.',
@@ -1290,7 +1299,7 @@ export const COMIC_BOOKS = [
       {
         number: 4,
         title: '13 Kilometre Kararan Kıyı ve Felç Olan Yaşam',
-        image: 'assets/comics/rapor-kalecik/page-4.png',
+        image: 'assets/comics/rapor-kalecik/page-4.webp',
         alt: 'Sayfa 4: Aksadan Bafraya 12,5-13 km kıyının kirlenmesi, Tahal Ltd. su arıtma tesisinin 19 gün durması, Deepsea Fisheries balık çiftliğinin kirlenmesi ve Thalassa Resort kumsalının fuel oil kaplanması.',
         summary:
           'Aksa santralinden Bafra Turizm Bölgesi’ne uzanan 12,5–13 km kıyı şeridi (KKTC kıyılarının %3’ü) yoğun biçimde kirleniyor. Kazanın merkezindeki 1 km’de kayalarda tek bir deniz canlısı kalmıyor! Tahal Ltd. su arıtma tesisi 19 gün duruyor, su tankerlerle taşınıyor; balık avcılığı 7 Kasım 2013’e dek yasaklanıyor ve plajlar fuel oil ile kaplanıyor.',
@@ -1309,7 +1318,7 @@ export const COMIC_BOOKS = [
       {
         number: 5,
         title: '1.000 Ton Kontamine Atık ve Toplanmayan Komite',
-        image: 'assets/comics/rapor-kalecik/page-5.png',
+        image: 'assets/comics/rapor-kalecik/page-5.webp',
         alt: 'Sayfa 5: Yaklaşık 1.000 ton kontamine atığın bertaraf edilememesi, DAÜ SAGAM izlemesi, iki tarafa kesilen 84.900er TL ceza ve Ağustos 2013te kurulan Kriz Yönetim Komitesinin hiç toplanmaması.',
         summary:
           'Yaklaşık 1.000 ton petrolle kirlenmiş kum, varil ve malzemenin bertarafı çözülemedi. Çevre Koruma Dairesi’nin denetleyecek uzmanı olmadığı için izlemeyi Aksa Enerji’nin anlaştığı DAÜ SAGAM yaptı. Mali zarar tespiti belirsiz kalırken yalnızca iki tarafa 84.900’er TL ceza kesildi; Ağustos 2013’te kurulan Kriz Yönetim Komitesi bile hiç toplanmadı!',

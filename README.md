@@ -24,5 +24,5 @@ Gençlere KKTC Sayıştay denetim raporlarını anlaşılır, görsel ve etkile�
 
 ## Yeni Sayı Ekleme
 
-1. Çizgi roman sayfalarını `assets/comics/<rapor-id>/page-1.png` ... şeklinde yerleştirin.
+1. Çizgi roman sayfalarını `assets/comics/<rapor-id>/page-1.webp` ... (ve kitaplık küçük resmi için `thumb.webp`) şeklinde yerleştirin.
 2. `data/comics.js` içindeki `COMIC_BOOKS` dizisine yeni rapor nesnesini ekleyin.

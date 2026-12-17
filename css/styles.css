@@ -591,8 +591,26 @@ img {
 
 .cover-art-frame img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  background: linear-gradient(110deg, #efe7d8 25%, #f8f3e9 37%, #efe7d8 63%);
+  background-size: 200% 100%;
+  transition: opacity 180ms ease-out;
+}
+
+.cover-art-frame img.is-loading,
+.comic-page-img.is-loading {
+  animation: paperShimmer 1.2s ease-in-out infinite;
+}
+
+@keyframes paperShimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 .cover-art-caption {
@@ -632,6 +650,9 @@ img {
   object-fit: contain;
   border-radius: 4px;
   cursor: zoom-in;
+  background: linear-gradient(110deg, #efe7d8 25%, #f8f3e9 37%, #efe7d8 63%);
+  background-size: 200% 100%;
+  transition: opacity 160ms ease-out;
 }
 
 .page-badge-top {

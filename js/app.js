@@ -231,7 +231,15 @@ function renderCover(book) {
 
       <div class="cover-art-col">
         <div class="cover-art-frame" id="coverArtTrigger" role="button" tabindex="0" aria-label="Kitabı aç ve 1. sayfaya geç">
-          <img src="${escapeHtml(book.coverImage)}" alt="${escapeHtml(book.title)} kapak önizlemesi" />
+          <img
+            id="activeCoverImg"
+            src="${escapeHtml(book.coverImage)}"
+            alt="${escapeHtml(book.title)} kapak önizlemesi"
+            width="1024"
+            height="576"
+            fetchpriority="high"
+            decoding="async"
+          />
           <div class="cover-art-caption">
             <span>İnteraktif Çizgi Rapor</span>
             <strong>Özet + Mini Test Dahil</strong>
@@ -240,6 +248,8 @@ function renderCover(book) {
       </div>
     </article>
   `;
+
+  prioritizeVisibleImage(document.getElementById('activeCoverImg'), book, 1);
 
   document.getElementById('openBookBtn')?.addEventListener('click', () => goToPage(1));
   const coverArt = document.getElementById('coverArtTrigger');
@@ -273,13 +283,20 @@ function renderComicPage(book, page) {
         id="activeComicImg"
         src="${escapeHtml(page.image)}"
         alt="${escapeHtml(page.alt)}"
+        width="1024"
+        height="576"
+        fetchpriority="high"
+        decoding="async"
       />
     </figure>
   `;
 
+  const activeImg = document.getElementById('activeComicImg');
+  prioritizeVisibleImage(activeImg, book, page.number);
+
   const openCurrentZoom = () => openLightbox(page.image, `Sayfa ${page.number}: ${page.title}`);
   document.getElementById('zoomTriggerBtn')?.addEventListener('click', openCurrentZoom);
-  document.getElementById('activeComicImg')?.addEventListener('dblclick', openCurrentZoom);
+  activeImg?.addEventListener('dblclick', openCurrentZoom);
 }
 
 function renderCompanionPanel(page) {
@@ -554,22 +571,34 @@ function renderLibrary() {
     labelEl.textContent = `Kitaplık (${COMIC_BOOKS.length})`;
   }
 
-  const booksHtml = COMIC_BOOKS.map(
-    (book, idx) => `
+  const drawerOpen = els.libraryDrawer.classList.contains('is-open');
+
+  const booksHtml = COMIC_BOOKS.map((book, idx) => {
+    const thumbSrc = escapeHtml(book.thumbImage || book.coverImage);
+    const imgAttr = drawerOpen ? `src="${thumbSrc}"` : `data-src="${thumbSrc}"`;
+    return `
       <button
         type="button"
         class="library-book-card ${idx === state.bookIndex ? 'is-active' : ''}"
         data-book-index="${idx}"
       >
-        <img class="library-thumb" src="${escapeHtml(book.coverImage)}" alt="${escapeHtml(book.title)}" />
+        <img
+          class="library-thumb"
+          ${imgAttr}
+          alt="${escapeHtml(book.title)}"
+          width="320"
+          height="180"
+          loading="lazy"
+          decoding="async"
+        />
         <div class="library-book-meta">
           <span class="library-code">${escapeHtml(book.reportCode)}</span>
           <span class="library-book-title">${escapeHtml(book.title)}</span>
           <span class="library-book-sub">${escapeHtml(book.institution)} · ${book.pages.length} sayfa</span>
         </div>
       </button>
-    `
-  ).join('');
+    `;
+  }).join('');
 
   const totalPages = COMIC_BOOKS.reduce((sum, b) => sum + b.pages.length, 0);
   const totalQuestions = COMIC_BOOKS.reduce((sum, b) => sum + (b.quiz?.length || 0), 0);
@@ -587,7 +616,15 @@ function renderLibrary() {
   });
 }
 
+function hydrateLibraryThumbnails() {
+  els.libraryList.querySelectorAll('img[data-src]').forEach((img) => {
+    img.src = img.dataset.src;
+    img.removeAttribute('data-src');
+  });
+}
+
 function openLibraryDrawer() {
+  hydrateLibraryThumbnails();
   els.drawerBackdrop.hidden = false;
   els.libraryDrawer.classList.add('is-open');
   els.libraryDrawer.setAttribute('aria-hidden', 'false');
@@ -732,15 +769,74 @@ function toggleFullscreen() {
   }
 }
 
-function preloadBookImages(book) {
-  book.pages.forEach((p) => {
+const preloadedUrls = new Set();
+let preloadSessionId = 0;
+
+function prioritizeVisibleImage(imgEl, book, currentPageNumber) {
+  if (!imgEl) return;
+
+  const onVisibleReady = () => {
+    imgEl.classList.add('is-loaded');
+    preloadedUrls.add(imgEl.getAttribute('src'));
+    scheduleSequentialPreload(book, currentPageNumber);
+  };
+
+  if (imgEl.complete && imgEl.naturalWidth > 0) {
+    onVisibleReady();
+  } else {
+    imgEl.classList.add('is-loading');
+    imgEl.addEventListener('load', () => {
+      imgEl.classList.remove('is-loading');
+      onVisibleReady();
+    }, { once: true });
+    imgEl.addEventListener('error', () => {
+      imgEl.classList.remove('is-loading');
+    }, { once: true });
+  }
+}
+
+function scheduleSequentialPreload(book, startFromPageNumber = 1) {
+  const session = ++preloadSessionId;
+
+  // Order pages starting from the next page the reader is most likely to turn to
+  const ordered = [
+    ...book.pages.filter((p) => p.number >= startFromPageNumber),
+    ...book.pages.filter((p) => p.number < startFromPageNumber),
+  ]
+    .map((p) => p.image)
+    .filter((url) => !preloadedUrls.has(url));
+
+  const loadNext = (idx) => {
+    if (session !== preloadSessionId) return;
+    if (idx >= ordered.length) {
+      // Once the active book's 5 pages are cached, quietly hydrate 17 KB drawer thumbnails during idle time
+      const idleFn = window.requestIdleCallback || ((cb) => window.setTimeout(cb, 300));
+      idleFn(() => {
+        if (session === preloadSessionId) hydrateLibraryThumbnails();
+      });
+      return;
+    }
+
+    const url = ordered[idx];
+    if (preloadedUrls.has(url)) {
+      loadNext(idx + 1);
+      return;
+    }
+
     const img = new Image();
-    img.src = p.image;
-  });
+    img.decoding = 'async';
+    img.onload = () => {
+      preloadedUrls.add(url);
+      loadNext(idx + 1);
+    };
+    img.onerror = () => loadNext(idx + 1);
+    img.src = url;
+  };
+
+  loadNext(0);
 }
 
 function renderAll() {
-  preloadBookImages(getCurrentBook());
   renderLibrary();
   renderBookView();
   renderControls();
