@@ -467,4 +467,154 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md192026',
+    reportCode: 'MD 19/2026',
+    year: 2026,
+    auditPeriod: '2004–2026 (27 Ekim 2026 Raporu)',
+    institution: 'Eski Eserler ve Müzeler Dairesi (Esentepe)',
+    title: '20 Yıl Tek Taş Onarılmayan Tarihi Harup Ambarı',
+    subtitle: 'Deniz kenarındaki tarihi devlet mirası, projesiz ve teminatsız komik kiralarla nasıl 20 yıl aynı şirkette kaldı?',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md192026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Tarihi Miras', 'Kamu İhalesi', 'Teminat & Kira'],
+    keyMetrics: [
+      { label: 'Onarılmadan Geçen Süre', value: '20 Yıl', tone: 'danger' },
+      { label: '2018 Aylık Kira (10 Yıl)', value: '200 TL / Ay', tone: 'warning' },
+      { label: '200.000 £ Söze Teminat', value: '0 TL', tone: 'danger' },
+      { label: 'Denetim Sonucu', value: 'Hukuk Dairesi', tone: 'neutral' },
+    ],
+    takeaway:
+      'Deniz kıyısındaki tarihi yapılar hepimizin ortak mirasıdır. Onaylı proje, güçlü banka teminatı ve açık ihale kuralı işletilmediğinde hem tarihi eserler çürümeye terk edilir hem de kamu hakkı korunamaz.',
+    pages: [
+      {
+        number: 1,
+        title: 'Halkın Mirası ve Üç Altın Kural',
+        image: 'assets/comics/rapor-md192026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Kıdemli Denetçisi Hüseyin Özgit, Esentepe sahilindeki koruma altındaki tarihi Harup Ambarı için gereken üç temel kuralı (Onaylı Plan, Güvence Parası, Açık Yarış) anlatıyor.',
+        summary:
+          'Esentepe sahilindeki koruma altındaki tarihi Harup Ambarı, 20 yıl boyunca aynı şirkete kiralanmış ama tek bir taşı bile onarılmamış! Sayıştay Kıdemli Denetçisi Hüseyin Özgit, kamu mirasını koruyan 3 basit kuralı hatırlatıyor: Onaylı Plan, Güvence Parası ve Açık Yarış (İhale).',
+        callout: 'Devlet malı herkesin ortak mirasıdır; ucuza kiralamak isteyen her şirket bu 3 kurala uymak zorundadır.',
+        terms: [
+          {
+            term: 'Harup Ambarı',
+            definition: 'Kıbrıs’ta tarihsel olarak keçiboynuzu (harup) ürünlerinin depolandığı ve deniz yoluyla taşındığı koruma altındaki tarihi taş yapı.',
+          },
+          {
+            term: 'Açık Yarış (İhale)',
+            definition: 'Devlet mallarının gizli anlaşmalarla değil, herkesin katılabildiği şeffaf rekabet ortamında en iyi teklife kiralanması.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Projesiz İmza ve Aylık 20 YTL Kira',
+        image: 'assets/comics/rapor-md192026/page-2.png',
+        alt: 'Sayfa 2: 16.11.2007de Müdür Fuat Azimlinin komisyon kararını değiştirip onaylı proje olmadan aylık 20 YTLye sözleşme imzalaması ve 2007-2012 arasında tek çivi çakılmaması.',
+        summary:
+          '16.11.2007’de dönemin Müdürü Fuat Azimli, Kira Komisyonu’nun "proje onaylanırsa sadece restoran" kararını değiştirip projeyi beklemeden imzayı atıyor. Uzman onaylı çizim ve masraf listesi olmadan aylık kira sadece 20 YTL oluyor. 2007–2012 arası 5 yıl geçiyor, tek bir çivi bile çakılmıyor!',
+        callout: 'Kira indirimi ancak uzmanların onayladığı çizim ve gerçek restorasyon masraf listesiyle yapılabilir.',
+        terms: [
+          {
+            term: 'Kira Komisyonu',
+            definition: 'Devlete ait taşınmazların hangi şartlarda ve ne kadar bedelle kiralanacağını belirleyen resmi kurul.',
+          },
+          {
+            term: 'Masraf Listesi (Keşif)',
+            definition: 'Restorasyon veya inşaat işinin gerçek maliyetini kalem kalem gösteren, uzmanlarca onaylanması gereken teknik belge.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Mahkeme Ara Emri ve Teminatsız Sözleşme',
+        image: 'assets/comics/rapor-md192026/page-3.png',
+        alt: 'Sayfa 3: 2013te şirketin ara emri alması, 01.04.2014te Emine Pillinin aylık 100 YTL sözleşmesinde onaylı proje ve banka teminat mektubu alınmaması.',
+        summary:
+          '2013’te sözleşmesi biten şirket dava açıp mahkemeden "başkasına kiralanamaz" ara emri alıyor. 01.04.2014’te yeni müdür butik moteli reddedip aylık 100 YTL’ye sadece restoran-havuz sözleşmesi yapıyor; ancak yine onaylı proje ve Banka Teminat Mektubu alınmıyor. Teminat olmayınca şirket iş yapmasa da hiçbir şey kaybetmiyor!',
+        callout: 'Banka teminatı, şirket sözünü tutmazsa devletin el koyabileceği güvence parasıdır.',
+        terms: [
+          {
+            term: 'Ara Emri',
+            definition: 'Bir dava sonuçlanana kadar mevcut durumun değişmesini geçici olarak durduran mahkeme kararı.',
+          },
+          {
+            term: 'Banka Teminat Mektubu',
+            definition: 'Bir şirketin sözleşmedeki yükümlülüklerini yerine getirmemesi halinde bankanın devlete ödeme yapacağını garanti eden resmi belge.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Arşive Kilitlenen Savcılık Uyarısı',
+        image: 'assets/comics/rapor-md192026/page-4.png',
+        alt: 'Sayfa 4: 15 Kasım 2016 Kamu İhale Yasası, 25.09.2017 Hukuk Dairesinin ihalesiz kiralama yapılamaz uyarısının arşive gizlenmesi ve 13.12.2018de aylık 200 TLye 10 yıllık imza.',
+        summary:
+          '15 Kasım 2016’da yeni Kamu İhale Yasası yürürlüğe giriyor. Hukuk Dairesi 25.09.2017’de net bir uyarı gönderiyor: "15.11.2016 sonrası ihalesiz kiralama yapılamaz!" Ancak Müdür bu yazıyı komisyona göstermeyip arşive kilitliyor. 13.12.2018’de ihalesiz ve sıfır teminatla, aylık 200 TL’ye tam 10 yıllık imza atılıyor!',
+        callout: 'Emine Pilli, 2020 yılında savcılık uyarısının gizlendiğini resmen ihbar edecekti.',
+        terms: [
+          {
+            term: 'Kamu İhale Yasası',
+            definition: 'Devlet mallarının kiralanması veya alım-satımında şeffaf, açık yarışma (ihale) zorunluluğu getiren yasa.',
+          },
+          {
+            term: 'Hukuki Görüş (Uyarı)',
+            definition: 'KKTC Hukuk Dairesi’nin bir işlemin yasaya uygun olup olmadığı konusunda kurumlara verdiği bağlayıcı hukuki yönlendirme.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Mühürlenen Rapor ve Savcılık Süreci',
+        image: 'assets/comics/rapor-md192026/page-5.png',
+        alt: 'Sayfa 5: 21.03.2019da proje onaylansa da şirketin başlamaması, üç büyük usulsüzlük özeti ve 27 Ekim 2026da MD 19/2026 raporunun KKTC Hukuk Dairesine teslim edilmesi.',
+        summary:
+          '21.03.2019’da proje sonunda onaylansa da şirket yine işe başlamıyor; sonraki yöneticiler de sözleşmeyi feshetmiyor. 27 Ekim 2026’da MD 19/2026 sayılı Sayıştay raporu mühürleniyor ve usulsüzlük dosyaları KKTC Hukuk Dairesi’ne teslim ediliyor: Ya yüksek teminatla restorasyon hemen başlasın ya da sözleşme bitsin!',
+        callout: '3 Büyük Usulsüzlük: Projesiz komik kiralar + 200.000 £ söze sıfır teminat + Gizlenen savcılık uyarısıyla ihalesiz 10 yıllık sözleşme.',
+        terms: [
+          {
+            term: 'Sözleşmenin Feshi',
+            definition: 'Karşı taraf taahhütlerini yerine getirmediğinde kurumun sözleşmeyi resmen sonlandırarak kamu malını geri alması.',
+          },
+          {
+            term: 'Usulsüzlük Dosyası',
+            definition: 'Yasa ve tüzüklere aykırı idari işlemlerin tüm kanıtlarıyla birlikte savcılığa (Hukuk Dairesi) sunulmak üzere derlenmiş hali.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: '2014 ve 2018 sözleşmelerinde Banka Teminat Mektubu alınmaması neye yol açtı?',
+        options: [
+          'Restorasyon daha hızlı tamamlandı.',
+          'Şirket hiçbir iş yapmasa da kaybedeceği bir güvence parası olmadı.',
+          'Kira bedeli otomatik olarak yükseldi.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Banka teminatı, iş yapılmazsa devletin el koyacağı güvence parasıdır. Teminat alınmayınca şirket yıllarca hiçbir şey yapmadan bekleyebildi.',
+      },
+      {
+        question: '25.09.2017 tarihli KKTC Hukuk Dairesi uyarısı ne diyordu ve ona ne oldu?',
+        options: [
+          '15.11.2016 sonrası ihalesiz kiralama yapılamaz diyordu; ancak komisyondan gizlenip arşive kilitlendi.',
+          'İhalesiz 10 yıllık kiralamaya izin veriyordu.',
+          'Binanın yıkılmasını öneriyordu.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! Hukuk Dairesi açıkça ihalesiz kiralama yapılamayacağını bildirmesine rağmen bu yazı komisyona gösterilmedi.',
+      },
+      {
+        question: 'Sayıştay MD 19/2026 raporunda Daire’ye hangi net çağrıyı yaptı?',
+        options: [
+          'Kira süresini 20 yıl daha uzatın.',
+          'Ya yüksek teminatla restorasyonu hemen başlatın ya da bu sözleşmeyi bitirin!',
+          'Binayı tamamen kapatın.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Sayıştay dosyayı KKTC Hukuk Dairesi’ne teslim ederken, tarihi mirasın korunması için ya gerçek teminatla restorasyon ya da sözleşmenin feshi çağrısı yaptı.',
+      },
+    ],
+  },
 ];
