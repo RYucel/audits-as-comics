@@ -228,12 +228,12 @@ img {
 .reader-main {
   flex: 1;
   width: 100%;
-  max-width: 1180px;
+  max-width: 1520px;
   margin: 0 auto;
-  padding: 14px 24px 20px;
+  padding: 14px 18px 24px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
 }
 
 .book-stage-wrapper {
@@ -241,13 +241,13 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 12px;
 }
 
 .side-nav-btn {
   flex: 0 0 auto;
-  width: 46px;
-  height: 46px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   border: 1px solid var(--border-ink);
   background: rgba(252, 249, 242, 0.94);
@@ -275,9 +275,9 @@ img {
 .book-frame {
   position: relative;
   width: 100%;
-  max-width: 900px;
+  max-width: 1360px;
   aspect-ratio: 16 / 9;
-  min-height: 380px;
+  min-height: 440px;
   border-radius: 6px 14px 14px 6px;
   background: var(--paper);
   border: 1.5px solid rgba(20, 32, 46, 0.22);
@@ -623,7 +623,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 18px 10px 24px;
+  padding: 6px 10px 6px 16px;
 }
 
 .comic-page-img {
@@ -922,13 +922,13 @@ img {
 
 .companion-panel {
   width: 100%;
-  max-width: 1040px;
+  max-width: 1360px;
   margin: 0 auto;
   border-radius: var(--radius-md);
   background: rgba(252, 249, 242, 0.92);
   border: 1px solid var(--border-ink);
   box-shadow: var(--shadow-soft);
-  padding: 16px 20px;
+  padding: 18px 22px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -948,12 +948,12 @@ img {
 .companion-heading-wrap {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
 }
 
 .companion-kicker {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -962,14 +962,14 @@ img {
 
 .companion-summary {
   margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.55;
+  font-size: 1rem;
+  line-height: 1.58;
   color: var(--ink);
 }
 
 .companion-callout {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 0.88rem;
   color: var(--ink-muted);
   font-weight: 500;
 }
@@ -979,12 +979,12 @@ img {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  padding-top: 8px;
+  padding-top: 10px;
   border-top: 1px dashed var(--border-ink);
 }
 
 .terms-label {
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: var(--ink-soft);
   margin-right: 2px;
@@ -994,12 +994,12 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 5px 11px;
+  padding: 6px 13px;
   border-radius: 999px;
   border: 1px solid rgba(39, 83, 107, 0.26);
   background: var(--paper);
   color: var(--sea);
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 600;
   transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
@@ -1012,12 +1012,12 @@ img {
 }
 
 .term-definition-card {
-  padding: 11px 14px;
+  padding: 12px 16px;
   border-radius: var(--radius-sm);
   background: var(--paper-warm);
   border-left: 3px solid var(--brass);
-  font-size: 0.86rem;
-  line-height: 1.5;
+  font-size: 0.93rem;
+  line-height: 1.55;
   color: var(--ink);
 }
 
@@ -1032,7 +1032,7 @@ img {
 
 .book-controls {
   width: 100%;
-  max-width: 1040px;
+  max-width: 1360px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -1325,7 +1325,8 @@ img {
 }
 
 .lightbox-stage img {
-  max-height: 84vh;
+  max-height: 92vh;
+  max-width: 96vw;
   width: auto;
   border-radius: 6px;
   transform-origin: center center;
