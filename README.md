@@ -11,6 +11,7 @@ Gençlere KKTC Sayıştay denetim raporlarını anlaşılır, görsel ve etkile�
 5. **MD 6/2026** — *Zamanında Takip Edilmeyen Eski Haber Borçları* (Türk Ajansı-Kıbrıs — T.A.K.)
 6. **MD 10/2026** — *Acil İlaç Alımlarında Aşılan 69,7 Milyon TL’lik Tavan* (İlaç ve Eczacılık Dairesi — Sağlık Bakanlığı)
 7. **MD 13/2026** — *4,3 Milyon Euro’luk Sayaç İhalesinde Eriyen Kalkan* (KIB-TEK)
+8. **MD 16/2026** — *Flaş Patlıyor Ama Ceza Neden Kesilmiyor?* (Ulaştırma Bakanlığı & Polis Genel Müdürlüğü)
 
 ## Özellikler
 

@@ -1063,4 +1063,150 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md162026',
+    reportCode: 'MD 16/2026',
+    year: 2026,
+    auditPeriod: '2023–2026 (15 Eylül 2026 Raporu)',
+    institution: 'Ulaştırma Bakanlığı & Polis Genel Müdürlüğü',
+    title: 'Flaş Patlıyor Ama Ceza Neden Kesilmiyor?',
+    subtitle: 'Yenilenen trafik kameralarında kopan yazılım zinciri, yenilenmeyen SSL sertifikası ve askıda kalan 600,3 milyon TL’lik cezanın hikâyesi.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md162026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Trafik & Teknoloji', 'Yazılım Entegrasyonu', 'Kamu Zararı'],
+    keyMetrics: [
+      { label: 'Askıda Kalan Eski Cezalar', value: '600,3 Milyon TL', tone: 'danger' },
+      { label: 'Testte Uçan Yeni Cezalar', value: '173,9 Milyon TL', tone: 'warning' },
+      { label: 'Askıdaki GKRY Cezası', value: '19.918 Adet', tone: 'warning' },
+      { label: 'Denetim Sonucu', value: 'Hukuk Dairesi', tone: 'neutral' },
+    ],
+    takeaway:
+      'Teknoloji projeleri sadece yeni cihazı direğe takmakla bitmez; arkasındaki yazılım entegrasyonu, güvenlik sertifikaları, yasal yetki ve denetim zinciri eksiksiz kurulmadığında milyonlarca lira boşa gider.',
+    pages: [
+      {
+        number: 1,
+        title: 'Kopan Yazılım Zinciri',
+        image: 'assets/comics/rapor-md162026/page-1.png',
+        alt: 'Sayfa 1: KKTC yollarında flaş patlatan hız kamerası, Sayıştay Denetçileri Selin Altınoğlu ve Metin Bayraktar; 1. Kamera Fotoğrafı, 2. Arka Ofis Yazılımı, 3. Polis Sistemi zincirinin kopması.',
+        summary:
+          '2006’dan beri çalışan trafik kameraları 2025’te yenilendi, sürücüler flaş patlayınca ceza geleceğini sanıyor ama tek bir ceza bile kesilmiyor! Çünkü fotoğraf çekmek yetmez: Verinin arka ofis yazılımından polisin puan sistemine akması gerekir; 2023 Protokolü ile değişim yapılırken bu zincir koptu.',
+        callout: '3 Halkalı Zincir: 1) Kamera Fotoğrafı → 2) Arka Ofis Yazılımı → 3) Polis Puan Sistemi.',
+        terms: [
+          {
+            term: 'Arka Ofis Yazılımı',
+            definition: 'Kameraların çektiği hız ihlali fotoğraflarını işleyip plaka bilgisiyle eşleştirerek resmi trafik cezasına dönüştüren sistem.',
+          },
+          {
+            term: 'Entegrasyon',
+            definition: 'İki farklı bilgisayar yazılımının (ör. kamera sistemi ile polis ceza sisteminin) birbiriyle sorunsuz veri alışverişi yapabilmesi.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Bir SSL Anahtarı Yüzünden Kilitlenen 600,3 Milyon TL',
+        image: 'assets/comics/rapor-md162026/page-2.png',
+        alt: 'Sayfa 2: Eski Gatso kameraları, lisans borcu anlaşmazlığı, 8 Nisan 2025te yıllık SSL sertifikası yenilenmeyince Xilium yazılımının kilitlenmesi ve askıda kalan 600.334.571,18 TL ile 19.918 GKRY cezası.',
+        summary:
+          'Yeni kameralar gelene kadar eski Gatso kameraları çalışacaktı; ancak lisans borcu anlaşmazlığında Bakanlık ödeme yapmadı. 8 Nisan 2025’te yıllık SSL güvenlik sertifikası yenilenmeyince Xilium yazılımı kilitlendi! Kameralar ihlal çekmeye devam etti ama ceza basılamadı: Tahmini 600.334.571,18 TL ve 19.918 GKRY cezası askıda kaldı!',
+        callout: 'Tek bir dijital güvenlik sertifikasının (SSL) yenilenmemesi yüz milyonlarca liralık kamu gelirini kilitledi.',
+        terms: [
+          {
+            term: 'SSL Güvenlik Sertifikası',
+            definition: 'Sunucular ile yazılımlar arasındaki bağlantıyı şifreleyen ve doğrulayan dijital giriş anahtarı. Süresi dolduğunda sistem güvenlik gereği kendini kilitler.',
+          },
+          {
+            term: 'Lisans Uyuşmazlığı',
+            definition: 'Kurum ile yazılım sağlayıcı şirket (HIP Computer Ltd.) arasında bakım veya kullanım bedeli konusunda yaşanan ödeme anlaşmazlığı.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Törenle Açılan Ama Polise Bağlanmayan Yeni Sistem',
+        image: 'assets/comics/rapor-md162026/page-3.png',
+        alt: 'Sayfa 3: 16 Ocak 2026da törenle devreye alınan 130 sabit kamera, teslim edilmeyen 20 mobil kamera, elektriksiz 6 kamera, Enforcex yazılımının 2000 model polis sistemine bağlanamaması ve 173.986.580 TL test kaybı.',
+        summary:
+          '130 sabit kamera kurulup 16 Ocak 2026’da törenle devreye alındı (20 mobil kamera teslim edilmedi, 6 kamera elektriksiz). Ancak yeni Enforcex yazılımı, 2000 model polis puan yazılımına ve GKRY araçlarını yakalayan Muhaceret Ağı’na bağlanmıyor! 4,5 aylık testte 173.986.580 TL ceza uçtu; lansmandan sonra da kesilen ceza sıfır!',
+        callout: 'Yeni polis puan yazılımı hâlâ bitmediği için yeni kameralar veri gönderse de ceza kesilemiyor.',
+        terms: [
+          {
+            term: 'Muhaceret Ağı',
+            definition: 'Ülkeye giriş-çıkış yapan yabancı plakalı (GKRY dahil) araçların ve sürücülerin sınır kapılarında takip edildiği resmi sistem.',
+          },
+          {
+            term: 'Trafik Puanlı İşlemler',
+            definition: 'Sürücülerin işlediği trafik ihlallerinin ceza puanı ve para cezası olarak işlendiği polis veri tabanı.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Gece Körlüğü, Sunucu Krizi ve Atıl Depolar',
+        image: 'assets/comics/rapor-md162026/page-4.png',
+        alt: 'Sayfa 4: Flaşsız kameraların gece çekimlerinde plaka seçilememesi, canlı görüntü sunucusunun 31/2018 KGYS Yasasına aykırı olarak poliste değil Bakanlıkta olması ve depoda atıl eski kameralar.',
+        summary:
+          'İki büyük sorun daha tespit ediliyor: 1) Flaşsız yeni kameraların siyah-beyaz gece çekimlerinde plaka ve sürücü seçilemiyor; uyarı levhaları eksik. 2) Canlı görüntü sunucusu poliste değil Bakanlıkta — oysa 31/2018 KGYS Yasası polis kontrolünü şart koşuyor! Üstelik teknik inceleme ve demirbaş belgesi yok, eski kameralar depolarda atıl bekliyor.',
+        callout: 'Bakanlık, Sayıştay’ın 17 Şubat 2026 tarihli sorularına yanıt vermedi.',
+        terms: [
+          {
+            term: '31/2018 KGYS Yasası',
+            definition: 'Kent Güvenlik Yönetim Sistemi Yasası — kamusal alan ve trafik kameralarının canlı görüntü kontrolünün Polis Genel Müdürlüğü yetkisinde olmasını şart koşan yasa.',
+          },
+          {
+            term: 'Atıl Kamu Malı',
+            definition: 'Çalışır durumdayken planlama eksikliği yüzünden depoya kaldırılıp kullanılmayan ve değerini yitiren devlet ekipmanı.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: '600,3 Milyon TL Kayıp ve Hukuk Dairesine Sevk',
+        image: 'assets/comics/rapor-md162026/page-5.png',
+        alt: 'Sayfa 5: 10.04.2026da 134.486.034,67 TL ödeme, 41/2019 m. 89 Kamu Zararı Şüphesi ile 600,3 milyon TL kayıp ve atıl kameraların 15 Eylül 2026 tarihli MD 16/2026 raporuyla KKTC Hukuk Dairesine taşınması.',
+        summary:
+          'İki sistem arasındaki kopukluk yüzünden hem eski hem yeni kameralar ceza kesemedi. 10.04.2026’da 134.486.034,67 TL TC finansmanıyla ödendi; tahmini 600,3 milyon TL kayıp ceza ve atıl kameralar ise 41/2019 m. 89 kapsamında Kamu Zararı Şüphesi incelemesi için 15 Eylül 2026 tarihli MD 16/2026 raporuyla KKTC Hukuk Dairesi’ne taşındı.',
+        callout: 'Teknoloji sadece kamerayı direğe takmak değil; arkasındaki yazılımı, hukuku ve denetimi eksiksiz bağlamaktır.',
+        terms: [
+          {
+            term: 'Kamu Zararı Şüphesi',
+            definition: '41/2019 Sayılı Yasa m. 89 gereği, ihmal veya plansızlık sonucu oluşan büyük gelir kaybı ve atıl harcamaların hukuki sorumluluk tespiti için savcılığa taşınması.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: 'Eski Gatso kameralarının Xilium yazılımı 8 Nisan 2025’te neden kilitlendi?',
+        options: [
+          'Elektrik kesintisi yaşandığı için.',
+          'Lisans borcu anlaşmazlığında yıllık SSL güvenlik sertifikası yenilenmediği için.',
+          'Tüm sürücüler hız sınırına uyduğu için.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Yıllık SSL güvenlik sertifikası (dijital giriş anahtarı) yenilenmeyince Xilium kilitlendi ve tahmini 600,3 milyon TL ceza askıda kaldı.',
+      },
+      {
+        question: '16 Ocak 2026’da törenle açılan yeni kameralar neden ceza kesemedi?',
+        options: [
+          'Yeni Enforcex yazılımı, 2000 model polis puan sistemine ve Muhaceret Ağı’na bağlanamadığı için.',
+          'Kameralar sadece gece çalıştığı için.',
+          'Trafik cezaları yasayla kaldırıldığı için.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! Yazılım entegrasyonu tamamlanmadan törenle açılış yapıldığı için 4,5 aylık testte 173,9 milyon TL ceza uçtu ve sonrasında da ceza kesilemedi.',
+      },
+      {
+        question: '31/2018 KGYS Yasası’na göre canlı kamera görüntü sunucusunun kontrolü kimde olmalıdır?',
+        options: [
+          'Özel yazılım şirketinde.',
+          'Polis Genel Müdürlüğü (PGM) kontrolünde.',
+          'Sadece belediyelerde.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! 31/2018 KGYS Yasası canlı görüntü sunucusunun polis kontrolünde olmasını şart koşar.',
+      },
+    ],
+  },
 ];
