@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayıştay Çizgi Kitaplığı — Gençler İçin İnteraktif Denetim Hikâyeleri</title>
+  <meta
+    name="description"
+    content="KKTC Sayıştay raporlarını gençlerin kolayca anlayabileceği dilde sunan interaktif çizgi roman kitaplığı."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314202e'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='18' fill='%23fcf9f2'%3ES%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Top Editorial Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-left">
+        <button
+          type="button"
+          class="brand-button"
+          id="brandHomeBtn"
+          aria-label="Kitap kapağına dön"
+        >
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-text">
+            <span class="brand-title">Sayıştay Çizgi Kitaplığı</span>
+            <span class="brand-sub">Gençler için anlaşılır kamu denetimi</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="topbar-center" aria-live="polite">
+        <span class="active-report-badge" id="topbarReportCode">Rapor 01/2026</span>
+        <span class="active-report-title" id="topbarReportTitle">Kayıp 315.300 Doların İzinde</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="libraryToggleBtn"
+          aria-expanded="false"
+          aria-controls="libraryDrawer"
+          title="Kitaplık ve Bölümler"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+          <span class="btn-label">Kitaplık</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="soundToggleBtn"
+          aria-pressed="true"
+          title="Sayfa çevirme sesi"
+        >
+          <svg class="icon-sound-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+          </svg>
+          <svg class="icon-sound-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="fullscreenBtn"
+          title="Tam ekran okuma (F)"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9" />
+            <polyline points="9 21 3 21 3 15" />
+            <line x1="21" y1="3" x2="14" y2="10" />
+            <line x1="3" y1="21" x2="10" y2="14" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Interactive Book Workspace -->
+    <main class="reader-main" id="readerMain">
+      <div class="book-stage-wrapper">
+        <!-- Previous Page Floating Arrow -->
+        <button
+          type="button"
+          class="side-nav-btn side-nav-prev"
+          id="sidePrevBtn"
+          aria-label="Önceki sayfa"
+          title="Önceki sayfa (←)"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <!-- Tactile Hardcover Book Frame -->
+        <section
+          class="book-frame"
+          id="bookFrame"
+          aria-label="İnteraktif Çizgi Kitap"
+        >
+          <div class="book-spine" aria-hidden="true"></div>
+          <div class="book-paper-stack" aria-hidden="true"></div>
+
+          <!-- Dynamic Book Viewport -->
+          <div class="book-viewport" id="bookViewport">
+            <!-- Rendered by JS: Cover, Comic Spread Page, or Back Cover Summary/Quiz -->
+          </div>
+
+          <!-- Animated 3D Page Flip Overlay -->
+          <div class="page-flip-overlay" id="pageFlipOverlay" aria-hidden="true">
+            <div class="flip-sheet" id="flipSheet"></div>
+          </div>
+
+          <!-- Interactive Corner Curl Hint -->
+          <button
+            type="button"
+            class="page-curl-hint"
+            id="pageCurlBtn"
+            aria-label="Sonraki sayfaya çevir"
+            title="Sayfayı çevir"
+          >
+            <span class="curl-label">Çevir</span>
+          </button>
+        </section>
+
+        <!-- Next Page Floating Arrow -->
+        <button
+          type="button"
+          class="side-nav-btn side-nav-next"
+          id="sideNextBtn"
+          aria-label="Sonraki sayfa"
+          title="Sonraki sayfa (→)"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Youth-Friendly Companion Panel (Summary + Clickable Glossary Terms) -->
+      <section class="companion-panel" id="companionPanel" aria-label="Sayfa Rehberi ve Sözlük">
+        <!-- Populated dynamically for comic pages -->
+      </section>
+
+      <!-- Bottom Book Navigation & Progress Strip -->
+      <nav class="book-controls" aria-label="Kitap sayfa gezinme">
+        <button type="button" class="nav-pill-btn" id="prevBtn">
+          <span aria-hidden="true">←</span>
+          <span>Önceki</span>
+        </button>
+
+        <div class="page-stepper" id="pageStepper" role="tablist" aria-label="Sayfalar">
+          <!-- Populated dynamically -->
+        </div>
+
+        <button type="button" class="nav-pill-btn nav-pill-primary" id="nextBtn">
+          <span id="nextBtnLabel">Sonraki</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Library / Series Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="library-drawer"
+    id="libraryDrawer"
+    aria-label="Çizgi Roman Kitaplığı"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-eyebrow">SAYIŞTAY SERİSİ</p>
+        <h2 class="drawer-title">Çizgi Roman Kitaplığı</h2>
+      </div>
+      <button type="button" class="icon-btn" id="drawerCloseBtn" aria-label="Kitaplığı kapat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <p class="drawer-intro">
+      Her sayı, gerçek bir Sayıştay denetim raporunu sade ve akıcı bir hikâyeye dönüştürür.
+    </p>
+    <div class="library-list" id="libraryList">
+      <!-- Populated dynamically -->
+    </div>
+  </aside>
+
+  <!-- Full-Resolution Comic Zoom Lightbox -->
+  <div
+    class="lightbox"
+    id="zoomLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Sayfa yakınlaştırma görünümü"
+    hidden
+  >
+    <div class="lightbox-toolbar">
+      <span class="lightbox-caption" id="lightboxCaption">Sayfa 1</span>
+      <div class="lightbox-actions">
+        <button type="button" class="lightbox-btn" id="zoomOutBtn" aria-label="Uzaklaştır">−</button>
+        <span class="zoom-level-text" id="zoomLevelText">100%</span>
+        <button type="button" class="lightbox-btn" id="zoomInBtn" aria-label="Yakınlaştır">+</button>
+        <button type="button" class="lightbox-btn" id="zoomResetBtn" aria-label="Sıfırla">Sıfırla</button>
+        <button type="button" class="lightbox-btn lightbox-close" id="lightboxCloseBtn" aria-label="Kapat">Kapat ✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImg" alt="" draggable="false" />
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

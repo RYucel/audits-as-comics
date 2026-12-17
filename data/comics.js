@@ -1,0 +1,470 @@
+/**
+ * Sayıştay Çizgi Kitaplığı — Veri Kaynağı
+ * Yeni bir çizgi roman serisi eklemek için COMIC_BOOKS dizisine yeni bir nesne ekleyin
+ * ve görselleri assets/comics/<id>/ klasörüne yerleştirin.
+ */
+
+export const COMIC_BOOKS = [
+  {
+    id: 'rapor-012026',
+    reportCode: 'Rapor 01/2026',
+    year: 2026,
+    auditPeriod: '2021–2023 Mali Yılları',
+    institution: 'K.T. Kıyı Emniyeti (K.T.K.E.)',
+    title: 'Kayıp 315.300 Doların İzinde',
+    subtitle: 'Bir kamu şirketi neden birden zarar etti? Römorkör faturalarının peşindeki iki denetçinin hikâyesi.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-012026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Denizcilik', 'Kamu Zararı', 'Tüzük İhlali'],
+    keyMetrics: [
+      { label: '2023 Yılı Zararı', value: '3.883.624 TL', tone: 'neutral' },
+      { label: '1. Bulgu (Eksik Tarife)', value: '107.400 $', tone: 'warning' },
+      { label: '2. Bulgu (Römorkörsüz Sefer)', value: '207.900 $', tone: 'warning' },
+      { label: 'Toplam Kamu Zararı', value: '315.300 $', tone: 'danger' },
+    ],
+    pages: [
+      {
+        number: 1,
+        title: 'Bilançodaki Sürpriz Düşüş',
+        image: 'assets/comics/rapor-012026/page-1.png',
+        alt: 'Sayfa 1: Genç ve kıdemli Sayıştay denetçisi K.T. Kıyı Emniyeti şirketinin 2023 zararını ve römorkör faturalarını inceliyor.',
+        summary:
+          '2021 ve 2022 yıllarını kârla kapatan K.T. Kıyı Emniyeti, 2023’te aniden 3,88 milyon TL zarar açıklıyor. İki denetçi faturaları açınca gemi manevra saatleri ile kesilen tutarların uyuşmadığını fark ediyor.',
+        callout: 'İpucu: Bir kamu kurumunun gelir kuralları yasa ve tüzükle sabittir; keyfi değiştirilemez.',
+        terms: [
+          {
+            term: 'Bilanço',
+            definition: 'Bir kurumun belirli bir dönemdeki gelir, gider, varlık ve borçlarını gösteren mali fotoğraf.',
+          },
+          {
+            term: 'Römorkör',
+            definition: 'Dev yük gemilerini ve tankerleri limana güvenle yanaştırmak için itip çeken yüksek güçlü özel tekne.',
+          },
+          {
+            term: 'Kılavuzluk Tüzüğü',
+            definition: '83/2007 sayılı Yasa kapsamında, limanlarda verilecek kılavuzluk ve römorkör hizmetlerinin kurallarını ve ücretlerini belirleyen resmi düzenleme.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: '1. Bulgu: Eksik Kesilen Faturalar',
+        image: 'assets/comics/rapor-012026/page-2.png',
+        alt: 'Sayfa 2: Bir saati aşan manevralar ve yolda geçen sürenin faturaya eksik yazılmasıyla oluşan 107.400 dolarlık kayıp anlatılıyor.',
+        summary:
+          'Tüzük, 1 saati aşan manevraların ve yolda geçen sürenin tam ücretlendirilmesini emrediyor. Ancak eski yönetim kendi yorumuyla sabit ücret almış. Sonuç: 3 yılda tam 107.400 dolar eksik tahsilat!',
+        callout: 'Yeni Müdür Kaptan Murat Salel de 27.09.2024’te iç denetimlerde aynı eksiğin tespit edildiğini doğruladı.',
+        terms: [
+          {
+            term: 'Eksik Tahsilat',
+            definition: 'Kurumun yasal olarak alması gereken bir geliri, daha düşük hesaplayarak veya hiç almayarak kasasına eksik sokması.',
+          },
+          {
+            term: 'İç Denetim',
+            definition: 'Kurumun kendi işleyişini dışarıdan biri gelmeden önce içeride kontrol ederek hataları bulma süreci.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: '2. Bulgu: Römorkörsüz Yanaşan Gemiler',
+        image: 'assets/comics/rapor-012026/page-3.png',
+        alt: 'Sayfa 3: Kalecik Akaryakıt, Alçı-Çimento ve Teknecik Santrali tesislerindeki zorunlu römorkör kuralı ve 3.500 Groston muafiyet hatası.',
+        summary:
+          'Kalecik Akaryakıt, Alçı-Çimento ve Teknecik Santrali gibi kritik tesislere gelen her gemi boyutuna bakılmaksızın römorkör almak zorunda. Fakat Limanlar Dairesi kayıtları incelenince 3.500 Groston altındaki gemilerin yasadışı biçimde muaf tutulduğu ortaya çıkıyor.',
+        callout: 'Tüzük Madde 11(5)(B)’de hiçbir boyut sınırı yoktur; kritik tesislerde her gemi kapsama girer.',
+        terms: [
+          {
+            term: 'Groston (GRT)',
+            definition: 'Bir geminin kapalı iç hacmini gösteren uluslararası ölçü birimi. Geminin büyüklüğünü sınıflandırmak için kullanılır.',
+          },
+          {
+            term: 'Muafiyet',
+            definition: 'Bir yükümlülükten veya ücretten yasal olarak hariç tutulma durumu. Yasal dayanak olmadan muafiyet tanınamaz.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Çapraz Kontrol ve 315.300 Dolarlık Fatura',
+        image: 'assets/comics/rapor-012026/page-4.png',
+        alt: 'Sayfa 4: 90 geminin 180 seferine römorkör çağrılmadığı, güvenlik riski ve toplam 315.300 dolarlık kamu zararı hesaplanıyor.',
+        summary:
+          'Yalnızca 2023’te 90 geminin tam 180 seferine römorkör çağrılmamış! Bu durum sadece 207.900 dolarlık ek gelir kaybı yaratmakla kalmıyor; akaryakıt ve enerji tesislerinde can ve mal güvenliğini de riske atıyor.',
+        callout: 'İki bulgunun toplamı: 107.400 $ + 207.900 $ = 315.300 $ kamu kaybı.',
+        terms: [
+          {
+            term: 'Çapraz Kontrol',
+            definition: 'İki farklı kurumun kayıtlarını (ör. Limanlar Dairesi gemi listesi ile K.T.K.E. faturalarını) karşılaştırarak gizli tutarsızlıkları yakalama yöntemi.',
+          },
+          {
+            term: 'Can ve Mal Güvenliği',
+            definition: 'Özellikle yakıt tankerlerinin kıyıya çarpma veya sızıntı riskine karşı römorkör desteğiyle güvenle yanaştırılması.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Final Raporu ve Savcılık Süreci',
+        image: 'assets/comics/rapor-012026/page-5.png',
+        alt: 'Sayfa 5: Taslak rapora cevap verilmemesi üzerine final raporuna Kamu Zararı mührü vuruluyor ve KKTC Hukuk Dairesine bildiriliyor.',
+        summary:
+          'Taslak rapor 14.11.2025’te kuruma gönderiliyor ama süre dolmasına rağmen tek bir yorum bile gelmiyor. Sayıştay, 41/2019 sayılı Yasa uyarınca "Kamu Zararı" tespiti yapıp dosyayı KKTC Hukuk Dairesi’ne (Savcılık) teslim ediyor.',
+        callout: 'Sayıştay denetimi hesap verilebilirliğin ilk adımıdır; hukuki takip artık savcılık makamındadır.',
+        terms: [
+          {
+            term: 'Taslak Rapor',
+            definition: 'Denetim kesinleşmeden önce ilgili kuruma görüş ve savunmasını sunması için gönderilen ön rapor.',
+          },
+          {
+            term: 'Kamu Zararı',
+            definition: '41/2019 sayılı Yasa Madde 89-2(D)’ye göre kamu gelirlerinin kurala aykırı biçimde eksik tahsil edilmesi veya kamu kaynağının kayba uğratılması.',
+          },
+          {
+            term: 'KKTC Hukuk Dairesi',
+            definition: 'Devletin hukuk işlerini ve savcılık (kamu davası) süreçlerini yürüten anayasal kurum.',
+          },
+        ],
+      },
+    ],
+    takeaway:
+      'Kamu kurumlarının kurallara uymaması yalnızca kağıt üzerinde bir hata değildir; hem hepimizin ortak kaynağı olan kamu gelirinin eksilmesine hem de kritik tesislerde güvenlik riskine yol açar. Sayıştay denetimi bu kayıpları görünür kılar.',
+    quiz: [
+      {
+        question: 'K.T.K.E. eski yönetimi 1. bulguda tüzüğü nasıl ihlal etti?',
+        options: [
+          'Römorkörleri tamamen hizmet dışı bıraktı.',
+          'Tüzüğü kendi yorumlayarak aşan süre ve yol zamanını eksik faturalandırdı.',
+          'Sadece yabancı gemilerden ücret aldı.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Kılavuzluk Tüzüğü aşan süre ve yol zamanının tam hesaplanmasını emrederken sabit tarife uygulanması 107.400 $ kayba yol açtı.',
+      },
+      {
+        question: 'Kalecik Akaryakıt ve Teknecik Santrali gibi tesislerde 3.500 Groston altı gemiler römorkörden muaf mıdır?',
+        options: [
+          'Evet, küçük gemiler her zaman muaftır.',
+          'Hayır, Tüzük Madde 11(5)(B)’de hiçbir boyut sınırı yoktur.',
+          'Sadece yaz aylarında muaftır.',
+        ],
+        correctIndex: 1,
+        explanation: 'Harika! Tüzükte boyut sınırı olmadığı için tüm gemilerin römorkör alması zorunludur; aksi hem gelir kaybı hem büyük güvenlik riskidir.',
+      },
+      {
+        question: 'Sayıştay toplam 315.300 dolarlık kamu zararını kesinleştirdiğinde ne yaptı?',
+        options: [
+          'Raporu sadece arşivde sakladı.',
+          'Dosyayı resmen KKTC Hukuk Dairesi’ne (Savcılık) bildirdi.',
+          'Kuruma yeni römorkör satın aldı.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Sayıştay denetimi tamamlandığında kamu zararı bulguları hukuki işlem ve hesap verme süreci için KKTC Hukuk Dairesi’ne iletilir.',
+      },
+    ],
+  },
+  {
+    id: 'rapor-md212026',
+    reportCode: 'MD 21/2026',
+    year: 2026,
+    auditPeriod: '2019–2026 (İhale 409/2019)',
+    institution: 'Eski Eserler ve Müzeler Dairesi',
+    title: 'Milyonluk Müze Turnikeleri Neden Hiç Çalışmadı?',
+    subtitle: 'Altı yıl boyunca tek bilet bile kesmeyen bilet makineleri, kayıp demirbaş kayıtları ve açık havada çürüyen milyonluk sistemin hikâyesi.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md212026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Kültürel Miras', 'Kamu İhalesi', 'Demirbaş & Altyapı'],
+    keyMetrics: [
+      { label: 'Ödenen Kamu Kaynağı', value: '1.367.055 TL', tone: 'danger' },
+      { label: 'Çalışmadan Geçen Süre', value: '6 Yıl', tone: 'warning' },
+      { label: 'Değişen Daire Müdürü', value: '5 Müdür', tone: 'neutral' },
+      { label: 'Kesilen Bilet Sayısı', value: '0 Bilet', tone: 'warning' },
+    ],
+    takeaway:
+      'İyi bir kamu harcaması sadece ihale açıp cihaz almak değildir. Altyapı, koruma ve resmi demirbaş takibi yapılmadığında halkın vergisiyle alınan milyonluk sistemler tek bir gün bile hizmet veremeden çürüyebilir.',
+    pages: [
+      {
+        number: 1,
+        title: 'Toza Terk Edilen Bilet Makineleri',
+        image: 'assets/comics/rapor-md212026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Denetçisi Buket Alioğlu Özgürlü, Lefkoşa Lüzinyan Evinde envanterde görünmeyen ve 6 yıldır çalışmayan 1.367.055,36 TL değerindeki müze turnike ve bilet makinelerini inceliyor.',
+        summary:
+          'Lefkoşa Lüzinyan Evi’nde yapılan denetimde, envanter listesinde bile görünmeyen bilet makineleri ve turnikeler bulunuyor. 2020 yılında tüm müzeler için KDV dahil 1.367.055,36 TL ödenmiş ama 6 yıldır tek bir bilet bile kesilmemiş!',
+        callout: 'Sayıştay, devletin ortak bütçesinden çıkan her kuruşun amacına ulaşıp ulaşmadığını denetler.',
+        terms: [
+          {
+            term: 'Envanter Listesi',
+            definition: 'Bir kurumun sahip olduğu tüm cihaz, eşya ve malzemenin adet ve konum bilgisiyle kayıtlı olduğu resmi sayım listesi.',
+          },
+          {
+            term: 'Ortak Bütçe',
+            definition: 'Vatandaşların ödediği vergilerle oluşan ve müze, okul, hastane gibi kamu hizmetlerini yaşatmak için kullanılan devlet kaynağı.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Kayıtsız Cihazlar ve Amaç Dışı Kullanım',
+        image: 'assets/comics/rapor-md212026/page-2.png',
+        alt: 'Sayfa 2: Eski Eserler ve Müzeler Dairesi Müdürü Emine Hilkat ile görüşme, demirbaş defterindeki eksik kayıtlar ve bilet bilgisayarının ofis PCsi olarak kullanılması.',
+        summary:
+          'Cihazlar dört bölgeye tutanakla gönderilmiş ama Daire’nin kendi demirbaş defterine hiç yazılmamış. Kayıt olmayınca takip de kopmuş: Taş Eserler Müzesi’nin bilet bilgisayarı bile Restorasyon Laboratuvarı’nda ofis bilgisayarına dönüşmüş!',
+        callout: 'Demirbaş kaydı tutulmayan kamu malları kolayca amaç dışı kullanılır ve denetimden kaçar.',
+        terms: [
+          {
+            term: 'Demirbaş Kaydı',
+            definition: 'Devletin satın aldığı her kalıcı eşyanın (bilgisayar, turnike, masa vb.) nerede ve kimin sorumluluğunda olduğunu gösteren resmi takip defteri.',
+          },
+          {
+            term: 'Tutanak',
+            definition: 'Bir teslimatın veya durumun tarih ve imzalarla resmen belgelendiği yazılı kayıt.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Altyapı Hazırlanmadan Açılan İhale',
+        image: 'assets/comics/rapor-md212026/page-3.png',
+        alt: 'Sayfa 3: Teknik sorumlu Ahmet Ercan, 409/2019 sayılı kamu ihalesinin elektrik ve internet altyapısı olmadan açıldığını, Girne Kalesindeki iki sunucunun boş yattığını ve 5 müdür değiştiğini anlatıyor.',
+        summary:
+          'Projenin teknik sorumlusu durumu tek cümleyle özetliyor: "Elektriği, interneti olmayan eve akıllı televizyon almak gibiydi." 409/2019 sayılı ihale altyapı ve restorasyonlar bitmeden açılmış; iki ana sunucu Girne Kalesi’nde boş yatarken 2019–2026 arasında 5 müdür değişmiş.',
+        callout: 'Pandemi, bütçe darlığı ve yönetim değişiklikleriyle yarım kalan proje yıllarca ertelendi.',
+        terms: [
+          {
+            term: 'Kamu İhalesi',
+            definition: 'Devletin mal veya hizmet alırken şeffaf, rekabetçi ve kurallı biçimde en uygun teklifi seçme süreci (ör. 409/2019 sayılı ihale).',
+          },
+          {
+            term: 'Altyapı',
+            definition: 'Bir sistemin çalışabilmesi için önceden hazır olması gereken elektrik, internet, kablolama ve fiziksel ortam koşulları.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Güneş ve Yağmur Altında Çürüyen Turnikeler',
+        image: 'assets/comics/rapor-md212026/page-4.png',
+        alt: 'Sayfa 4: Restorasyon biriminin tarihi taşlara zarar vermesin diye koruyucu tenteye izin vermemesi sonucu yaz güneşi ve kış yağmurunda paslanıp arızalanan dış mekan turnikeleri.',
+        summary:
+          'İhale şartnamesi dışarıdaki turnikeler için koruyucu tente istiyordu; ancak restorasyon birimi tarihi taşlara zarar vermesin diye izin vermedi. Korunaksız kalan milyonluk sistem yaz sıcağında kavruldu, kış yağmurunda su aldı ve 2024’te tamamen çürüdü.',
+        callout: 'Kurum içi birimler önceden koordine olsaydı cihazlar açık havada boşa çürümezdi.',
+        terms: [
+          {
+            term: 'Şartname',
+            definition: 'Bir ihalede alınacak ürünün teknik özelliklerini, kurulum koşullarını ve koruma gereksinimlerini belirleyen resmi belge.',
+          },
+          {
+            term: 'Restorasyon Birimi',
+            definition: 'Tarihi yapıların özgün dokusunu bozmadan korunmasından ve onarım izinlerinden sorumlu uzman birim.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Kamu Zararı ve Hukuk Dairesi Süreci',
+        image: 'assets/comics/rapor-md212026/page-5.png',
+        alt: 'Sayfa 5: 41/2019 Sayılı Yasa Madde 89/1 kapsamında kamu zararı tespiti, üç soruda özet ve dosyanın KKTC Hukuk Dairesine iletilmesi.',
+        summary:
+          'Sayıştay, 41/2019 sayılı Yasa Madde 89/1 uyarınca 1.367.055,36 TL’lik harcamanın amacına ulaşmadığını ve kamu zararı doğduğunu tespit ediyor. Daire demirbaş kayıtlarını düzeltecek; sorumlular hakkındaki son kararı KKTC Hukuk Dairesi verecek.',
+        callout: 'Üç Soruda Özet: Altyapısız alım çürüdü → Kayıtsızlık kamu zararı doğurdu → Dosya Hukuk Dairesi’ne gidiyor.',
+        terms: [
+          {
+            term: 'Kamu Zararı (Madde 89/1)',
+            definition: '41/2019 sayılı Yasa’ya göre kasıt veya ihmal yüzünden devlet parasının boşa gitmesi ya da değerini yitirmesi.',
+          },
+          {
+            term: 'İhmal',
+            definition: 'Gerekli özen, planlama ve kontrol sorumluluğunun yerine getirilmemesi sonucu zarara yol açılması.',
+          },
+          {
+            term: 'KKTC Hukuk Dairesi',
+            definition: 'Kamu zararına neden olan sorumlular hakkında yasal işlem ve savcılık sürecini yürüten anayasal kurum.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: 'Milyonluk müze turnike projesi neden daha başından aksadı?',
+        options: [
+          'Müzeler ziyaretçilere tamamen kapalıydı.',
+          'Elektrik ve internet altyapısı ile restorasyonlar tamamlanmadan ihale açıldı.',
+          'Turnikeler sadece yurt dışından kiralanmıştı.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Teknik sorumlunun dediği gibi, altyapı hazırlanmadan ihale açılması "elektriği olmayan eve akıllı TV almak" gibi oldu.',
+      },
+      {
+        question: 'Dışarıya kurulan turnikeler 2024’e gelindiğinde neden kullanılamaz hale geldi?',
+        options: [
+          'Koruyucu tente izni çıkmayınca güneş ve yağmur altında kalıp çürüdüler.',
+          'Ziyaretçi yoğunluğundan aşındılar.',
+          'Yazılım lisansı bittiği için söküldüler.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! Tarihi taşlara zarar vermesin diye tenteye izin verilmeyince cihazlar açık havada sıcaktan kavruldu ve yağmurdan su aldı.',
+      },
+      {
+        question: 'Demirbaş kaydının yapılmaması hangi soruna yol açtı?',
+        options: [
+          'Cihazların garantisi uzadı.',
+          'Cihazların takibi koptu ve bilet bilgisayarı bile ofis PC’si olarak amaç dışı kullanıldı.',
+          'Müze giriş ücretleri düştü.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Resmi demirbaş listesine kaydedilmeyen kamu malları denetimden kaçar ve kolayca amaç dışı kullanılır.',
+      },
+    ],
+  },
+  {
+    id: 'rapor-md42026',
+    reportCode: 'MD 4/2026',
+    year: 2026,
+    auditPeriod: '2020–2023 (2023 Hesapları Denetimi)',
+    institution: 'KKTC Kalkınma Bankası (SÜTEK & TÜK)',
+    title: 'Tek Bir Parantezle Aşılan Yasa',
+    subtitle: 'Devlet Kefaleti ve zorunlu komite raporu olmadan kullandırılan 90 milyon TL’lik dev kredilerin perde arkası.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md42026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Bankacılık', 'Devlet Kefaleti', 'Bütçe Yasası'],
+    keyMetrics: [
+      { label: '2020 SÜTEK Kredisi', value: '20 Milyon TL', tone: 'warning' },
+      { label: '2021 SÜTEK + TÜK', value: '70 Milyon TL', tone: 'danger' },
+      { label: 'Tespit Edilen İhlal', value: '3 Ayrı Yasa', tone: 'warning' },
+      { label: 'Denetim Sonucu', value: 'Hukuk Dairesi', tone: 'neutral' },
+    ],
+    takeaway:
+      'Kamu bankalarının dağıttığı milyonlarca liralık krediler, keyfi kararlarla değil sıkı yasal güvenlik kilitleriyle korunur. Bir iç yazıya eklenen parantez ve tek imza, Bakanlar Kurulu yetkisinin ve Bütçe Yasası’nın yerine geçemez.',
+    pages: [
+      {
+        number: 1,
+        title: 'Alarm Veren İki Dev Kredi Dosyası',
+        image: 'assets/comics/rapor-md42026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Denetçisi Numan Önder, KKTC Kalkınma Bankasının 2023 hesaplarını incelerken SÜTEK ve TÜK kredi dosyalarında Durum Tespit Raporu ve Devlet Garantisi eksik olduğunu fark ediyor.',
+        summary:
+          'Sayıştay Denetçisi Numan Önder, KKTC Kalkınma Bankası’nın 2023 hesaplarını incelerken SÜTEK ve TÜK’e verilen iki dev kredi dosyasında alarm veren eksikler buluyor: Milyonlarca lira verilmeden önce zorunlu olan Durum Tespit Raporu ve devlet garantisi kilitleri bomboş!',
+        callout: '45/1992 sayılı Yasa ile kurulan Kalkınma Bankası, kamu kaynağıyla kredi dağıtırken sıkı risk kurallarına uymak zorundadır.',
+        terms: [
+          {
+            term: 'Kredi İştirak Komitesi',
+            definition: 'Bankanın büyük kredileri onaylamadan önce başvuruyu teknik ve mali açıdan inceleyen uzman kurulu.',
+          },
+          {
+            term: 'Durum Tespit Raporu',
+            definition: 'Kredi alacak kurumun borcunu ödeyip ödeyemeyeceğini ve mali riskini ölçen zorunlu inceleme raporu.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Devlet Kefaleti Şartı ve Bütçe Sınırı',
+        image: 'assets/comics/rapor-md42026/page-2.png',
+        alt: 'Sayfa 2: 2 Nisan 2020de SÜTEKe rapor olmadan verilen 20 milyon TL kredi, 18 Mayıs 2021 Bakanlar Kurulu kararında devlet kefaleti olmaması ve 1 Haziran 2021 Banka Yönetim Kurulu şartı.',
+        summary:
+          '2 Nisan 2020’de SÜTEK’e ilk 20 milyon TL kredi, zorunlu Durum Tespit Raporu olmadan verilmiş. 18 Mayıs 2021’de Bakanlar Kurulu yeni kredi kararları almış ama Devlet Kefaleti vermemiş. 1 Haziran 2021’de Banka Yönetim Kurulu ise mutlaka Devlet Kefaleti alınmasını şart koşmuş.',
+        callout: '2021 Bütçe Yasası Madde 18 bu borçlanmalara açık sınır koyuyor; Devlet Kefaletini ise yalnızca Bakanlar Kurulu verebilir.',
+        terms: [
+          {
+            term: 'Devlet Kefaleti',
+            definition: 'Borçlu kurum krediyi ödeyemezse devletin o borcu üstleneceğine dair resmi garanti. Yalnızca Bakanlar Kurulu kararıyla verilebilir.',
+          },
+          {
+            term: 'Bütçe Yasası',
+            definition: 'Devletin o yıl ne kadar harcama yapabileceğini ve kurumların hangi sınırlarla borçlanabileceğini belirleyen temel yasa.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Tek Bir Parantezle Kırılan Kilit',
+        image: 'assets/comics/rapor-md42026/page-3.png',
+        alt: 'Sayfa 3: 4 Haziran 2021de Genel Müdürlük talimatına eklenen parantez, tek bakan imzalı kefaletname ve temlikname ile SÜTEKe 20 milyon TL ve TÜKe 50 milyon TL kredi kullandırılması.',
+        summary:
+          '4 Haziran 2021’de Banka Genel Müdürlüğü, birimlere giden talimata kritik bir parantez ekliyor: Bakanlar Kurulu kararı yerine, tek bir bakanın imzaladığı "kefaletname ve temlikname" yazıları kabul ediliyor. Böylece SÜTEK’e 20 milyon TL, TÜK’e 50 milyon TL daha komite raporu olmadan veriliyor!',
+        callout: 'Krediler: 27/2021 (20 milyon TL), 29/2021 (30 milyon TL) ve 35/2021 (20 milyon TL) — toplam 70 milyon TL.',
+        terms: [
+          {
+            term: 'Kefaletname',
+            definition: 'Bir borcun ödenmesine kefil olunduğunu bildiren yazılı taahhüt belgesi.',
+          },
+          {
+            term: 'Temlikname',
+            definition: 'Bir kurumun gelecekteki alacaklarını borcuna karşılık bankaya devrettiğini gösteren belge.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Savunma ve Cevapsız Kalan Taslak Rapor',
+        image: 'assets/comics/rapor-md42026/page-4.png',
+        alt: 'Sayfa 4: 11 Temmuz 2025 Sayıştay sorusu, 8 Ağustos 2025 Genel Müdür Babalikinin Bütçe Yasasını incelemedik savunması ve 10 Kasım 2025 Taslak Raporuna yanıt gelmemesi.',
+        summary:
+          'Sayıştay 11 Temmuz 2025’te yazılı açıklama istiyor. Genel Müdür Babaliki, "Bakanlar Kurulu kararı varken yasanın dikkate alındığını düşündük, bu yüzden Bütçe Yasasını incelemedik" diye savunma yapıyor. 10 Kasım 2025’te gönderilen Taslak Rapor’a ise Banka müdürlüğünden tek kelime yanıt bile gelmiyor.',
+        callout: 'Kamu yöneticileri, kararları uygulamadan önce ilgili yasalara uygunluğu bizzat kontrol etmekle yükümlüdür.',
+        terms: [
+          {
+            term: 'Yazılı Savunma',
+            definition: 'Denetim sırasında tespit edilen aykırılıklar için kurum yöneticilerinden resmi olarak alınan gerekçe ve açıklama.',
+          },
+          {
+            term: 'Taslak Rapor',
+            definition: 'Sayıştay raporunun kesinleşmeden önce kurumun son görüşünü eklemesi için paylaşılan ön hali.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Üç Yasal İhlal ve Hukuk Dairesine Sevk',
+        image: 'assets/comics/rapor-md42026/page-5.png',
+        alt: 'Sayfa 5: 45/2011 sayılı Yasa Md. 10/1, Krediler Tüzüğü Md. 8 ve 2021 Bütçe Yasası Md. 18 ihlalleri ile 2 Mart 2026da Bulgu 7.1.1in KKTC Hukuk Dairesine sevk edilmesi.',
+        summary:
+          'Sayıştay 3 ayrı yasal ihlali kesinleştiriyor: Tek bakan yazısı Devlet Kefaleti sayılmaz (45/2011 Md. 10/1), komite raporu olmadan kredi verilemez (Krediler Tüzüğü Md. 8) ve borçlanmalar 2021 Bütçe Yasası Md. 18’e aykırıdır. 2 Mart 2026’da Bulgu 7.1.1 yasallık onayından hariç tutulup KKTC Hukuk Dairesi’ne sevk ediliyor.',
+        callout: 'Kamu kaynağını koruyan yasalar, bir iç yazıdaki parantezle ve tek imzayla aşılamaz!',
+        terms: [
+          {
+            term: 'Yasallık Onayından Hariç Tutma',
+            definition: 'Sayıştay’ın, yasaya aykırı bulduğu bir mali işlemi onaylamayıp resmi raporunda şerh düşerek hukuki sürece taşıması.',
+          },
+          {
+            term: 'Hukuk Dairesine Sevk',
+            definition: 'Yasal ihlal tespit edilen bulgunun sorumlular hakkında hukuki işlem başlatılması için KKTC Hukuk Dairesi’ne iletilmesi.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: 'Devletin bir borca kefil olması anlamına gelen Devlet Kefaletini kim verebilir?',
+        options: [
+          'Herhangi bir bakan tek başına verebilir.',
+          'Yalnızca Bakanlar Kurulu verebilir.',
+          'Banka Genel Müdürü iç yazıyla verebilir.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! 45/2011 sayılı Yasa Madde 10(1)’e göre tek bakanın yazısı Devlet Kefaleti yerine geçmez; yetki yalnızca Bakanlar Kurulundadır.',
+      },
+      {
+        question: 'Banka Genel Müdürlüğü 4 Haziran 2021’deki talimat yazısında nasıl bir yöntemle kredi kilidini aştı?',
+        options: [
+          'Talimata bir parantez ekleyerek tek bakan imzalı kefaletname ve temliknameyi Devlet Kefaleti yerine koydu.',
+          'Kredileri döviz cinsinden dağıttı.',
+          'Bütçe Yasası’nı Meclis’te değiştirdi.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! Bir iç yazıya eklenen parantezle Bakanlar Kurulu yetkisi ve komite raporu şartı fiilen devre dışı bırakıldı.',
+      },
+      {
+        question: 'Sayıştay 2 Mart 2026’da Bulgu 7.1.1 için ne karar verdi?',
+        options: [
+          'Krediler ödendiği için dosyayı kapattı.',
+          'Bulguyu yasallık onayından hariç tuttu ve gereği için KKTC Hukuk Dairesi’ne bildirdi.',
+          'Yalnızca sözlü uyarı yapmakla yetindi.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! 3 ayrı yasal ihlal nedeniyle bulgu yasallık onayından hariç tutuldu ve hukuki süreç için KKTC Hukuk Dairesi’ne sevk edildi.',
+      },
+    ],
+  },
+];
