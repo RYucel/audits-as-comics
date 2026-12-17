@@ -763,4 +763,154 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md102026',
+    reportCode: 'MD 10/2026',
+    year: 2026,
+    auditPeriod: '2024 Mali Yılı Denetimi (05 Mayıs 2026)',
+    institution: 'İlaç ve Eczacılık Dairesi (Sağlık Bakanlığı)',
+    title: 'Acil İlaç Alımlarında Aşılan 69,7 Milyon TL’lik Tavan',
+    subtitle: 'Doğrudan alım sınırını aşan 20 dev ödeme, eksik hasta belgeleri ve teklifle faturası uyuşmayan kanser ilacı dosyaları.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md102026/page-1.png',
+    accentColor: '#b92b27',
+    tags: ['Sağlık', 'Doğrudan Alım', 'İç Kontrol'],
+    keyMetrics: [
+      { label: 'KDV Dahil Toplam Ödeme', value: '69.749.736 TL', tone: 'danger' },
+      { label: 'Sınırı Aşan İşlem', value: '20 Ödeme', tone: 'warning' },
+      { label: 'Yasal Tavan (Aralık 2024)', value: '2.021.800 TL', tone: 'neutral' },
+      { label: 'Öneri 8.2 Kuralı', value: 'Teklif = Fatura', tone: 'warning' },
+    ],
+    takeaway:
+      'Acil sağlık hizmetleri hayati önem taşır; ancak aciliyet şeffaflıktan vazgeçmek anlamına gelmez. Limit kontrolü, tam hasta belgesi ve teklif-fatura uyumu hem hastaları hem kamu bütçesini korur.',
+    pages: [
+      {
+        number: 1,
+        title: '20 Ödemede Aşılan Yasal Tavan',
+        image: 'assets/comics/rapor-md102026/page-1.png',
+        alt: 'Sayfa 1: Sayıştay Denetçileri Meliha Ekinci ve Mert Latifoğlu, İlaç ve Eczacılık Dairesinin 2024 yılında 2.021.800 TL doğrudan alım sınırını aşan 20 ödemede toplam 69.749.736,45 TL ödediğini tespit ediyor.',
+        summary:
+          'Acil ilaç ihtiyaçlarında ihale beklenmeden "Doğrudan Alım" yapılabilir; ancak 20/2016 Kamu İhale Yasası’na göre yasal tavan brüt asgari ücretin 50 katıdır (Aralık 2024’te 2.021.800 TL). İlaç ve Eczacılık Dairesi tam 20 ödemede bu sınırı aşarak KDV dahil 69.749.736,45 TL ödeme yapmış!',
+        callout: 'KDV hariç 66.428.320,43 TL, KDV dahil 69.749.736,45 TL tutarında doğrudan alım incelendi.',
+        terms: [
+          {
+            term: 'Doğrudan Alım',
+            definition: 'Acil ve zorunlu durumlarda uzun ihale süreci beklenmeden, ancak yasanın koyduğu parasal üst sınır içinde yapılan hızlı kamu alımı.',
+          },
+          {
+            term: 'Yasal Tavan',
+            definition: '20/2016 Kamu İhale Yasası md. 24(1)(Ç) gereği tek seferde doğrudan alım yapılabilecek en yüksek tutar (brüt asgari ücretin 50 katı).',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'Bakanlık Savunması ve Eksik Hasta Ekleri',
+        image: 'assets/comics/rapor-md102026/page-2.png',
+        alt: 'Sayfa 2: Sağlık Bakanlığı Müsteşarı Doç. Dr. Düriye Deren Oygarın 04.08.2025 tarihli savunması, hastaların tek faturada birleştirilmesi ve bazı dosyalarda hasta listesi ile doktor yazısının eksik çıkması.',
+        summary:
+          'Sağlık Bakanlığı Müsteşarı, ilaçların hastaya özel ve alternatifsiz kanser ilaçları olduğunu, tedaviler aksamasın diye çok sayıda hastanın tek faturada birleştirildiğini savunuyor. Fakat denetçiler dosyaları inceleyince limiti aşmayan bazı kanser alımlarında bile hasta listesi veya doktor yazısı olmadığını fark ediyor!',
+        callout: 'Her kamu harcamasının dayanağı olan belgeler (hasta listesi ve doktor yazısı) limit ne olursa olsun dosyada eksiksiz bulunmalıdır.',
+        terms: [
+          {
+            term: 'Alternatifsiz İlaç',
+            definition: 'Hastanın tedavisinde yerine başka bir eşdeğer ilacın kullanılamadığı, hastaya özel hayati ilaç.',
+          },
+          {
+            term: 'Dayanak Belge',
+            definition: 'Bir harcamanın gerçekten ihtiyaç üzerine ve kurallara uygun yapıldığını kanıtlayan doktor yazısı, hasta listesi gibi resmi ekler.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Kalemle Değiştirilen Adet ve Farklı Firmalar',
+        image: 'assets/comics/rapor-md102026/page-3.png',
+        alt: 'Sayfa 3: 24.12.2024 tarihli Keytruda 100 mg/4 ml alımında 60 adetin kalemle çizilip 100 yapılması ve teklif Tıp-Medden gelirken faturanın Medicellden kesilmesi.',
+        summary:
+          'Asıl şaşırtıcı çelişki teklif ve faturalarda ortaya çıkıyor: 24.12.2024 tarihli Keytruda alımında 60 adet kalemle çizilip 100 yapılmış! Üstelik teklif Tıp-Med’den (60 adet) alınırken fatura Medicell’den (100 adet) kesilmiş. 622299, 651840 ve 663963 numaralı büyük ödemelerde de firma isimleri uyuşmuyor.',
+        callout: 'Teklif veren firma ile faturayı kesen firmanın farklı olması ciddi bir denetim alarmıdır.',
+        terms: [
+          {
+            term: 'Teklif Belgesi',
+            definition: 'Bir firmanın belirli bir ürünü hangi adet ve fiyattan satacağını resmen taahhüt ettiği yazılı belge.',
+          },
+          {
+            term: 'Fatura Uyuşmazlığı',
+            definition: 'Onaylanan teklifteki miktar, fiyat veya firma adının ödeme yapılan faturadaki bilgilerle tutmaması durumu.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'Ortak Hissedar Olması Riski Ortadan Kaldırmaz',
+        image: 'assets/comics/rapor-md102026/page-4.png',
+        alt: 'Sayfa 4: Daire Müdürü Özlem Keskinoğlunun iki şirketin ortak hissedarı olduğunu belirtmesi ve denetçilerin bunun ciddi bir iç kontrol riski ve ihale mevzuatı ihlali olduğunu vurgulaması.',
+        summary:
+          'İlaç ve Eczacılık Dairesi Müdürü, iki şirketin ortak hissedarı olduğu için karışıklık yaşandığını söyleyip firmaları uyardıklarını belirtiyor. Denetçiler ise net: Ortak sahip olması durumu kurtarmaz! Teklifteki adet ve firma adıyla fatura tutmazsa kamu kaynağı şeffaf biçimde denetlenemez.',
+        callout: 'İhale Mevzuatı İhlali ve İç Kontrol Riski: Kurallar her şirket için ayrı ve net olmalıdır.',
+        terms: [
+          {
+            term: 'İç Kontrol Riski',
+            definition: 'Bir kurumun ödeme yapmadan önce belgeleri kontrol eden mekanizmalarının zayıf kalması nedeniyle hata veya usulsüzlüğe açık hale gelmesi.',
+          },
+          {
+            term: 'Ortak Hissedar',
+            definition: 'İki farklı ticari şirketin aynı kişi veya ortaklara ait olması. Hukuken her şirket ayrı bir tüzel kişiliktir ve faturaları birbirinin yerine kullanılamaz.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Öneri 8.2: Acil Sağlıkta Bile Şeffaflık Şart',
+        image: 'assets/comics/rapor-md102026/page-5.png',
+        alt: 'Sayfa 5: 05 Mayıs 2026 tarihli MD 10/2026 Sayıştay Denetim Raporu, Yasallık Görüşünde 20 işlemin mevzuata aykırı istisna sayılması ve Öneri 8.2 (Limit Kontrolü, Tam Belge, Teklif = Fatura).',
+        summary:
+          '05 Mayıs 2026 tarihli MD 10/2026 raporunda bu 20 işlem Yasallık Görüşü’nde mevzuata aykırı istisna sayıldı. Sayıştay’ın Öneri 8.2 kuralı net: Limit aşılmayacak, belgeler tam olacak, teklif ve fatura firması aynı kalacak! Bulgu 7.1.2, 41/2019 md. 89(1) kapsamındaki kamu zararı değerlendirmesine de dahil edildi.',
+        callout: '3 Altın Kural (Öneri 8.2): Limit Kontrolü · Tam Belge · Teklif = Fatura.',
+        terms: [
+          {
+            term: 'Yasallık Görüşü',
+            definition: 'Sayıştay’ın bir kurumun yıllık mali işlemlerinin yasa ve mevzuata uygun olup olmadığına dair verdiği resmi denetim kararı.',
+          },
+          {
+            term: 'Mevzuata Aykırı İstisna',
+            definition: 'Denetlenen kurumun genel hesapları içinde yasa dışı bulunarak onaydan ayrı tutulan ve raporlanan spesifik işlemler.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: '20/2016 Kamu İhale Yasası’na göre doğrudan alım tavanı neye göre belirlenir?',
+        options: [
+          'Kurum müdürünün kişisel takdirine göre.',
+          'Brüt asgari ücretin 50 katı (Aralık 2024’te 2.021.800 TL) olarak.',
+          'İlaç kutusu sayısına göre.',
+        ],
+        correctIndex: 1,
+        explanation: 'Doğru! Doğrudan alım acil durumlarda hız sağlar ama yasal tavan brüt asgari ücretin 50 katıyla sınırlıdır.',
+      },
+      {
+        question: 'Teklifi Tıp-Med’in verip faturayı Medicell’in kesmesi neden "ortak hissedar" gerekçesiyle geçerli sayılmadı?',
+        options: [
+          'Çünkü teklifteki adet ve firma adıyla fatura tutmazsa kamu kaynağı denetlenemez; bu ciddi bir iç kontrol riskidir.',
+          'Çünkü her iki şirket de yurt dışındaydı.',
+          'Çünkü fatura dövizle kesilmişti.',
+        ],
+        correctIndex: 0,
+        explanation: 'Harika! İki şirketin ortak sahibi olsa bile hukuken ayrı tüzel kişiliklerdir; teklif veren firma ile faturayı kesen firma birebir aynı olmalıdır.',
+      },
+      {
+        question: 'Sayıştay MD 10/2026 raporundaki Öneri 8.2 hangi üç kuralı şart koşar?',
+        options: [
+          'Sadece sözlü onay, tek firma, sınırsız bütçe.',
+          'Limit Kontrolü, Tam Belge ve Teklif = Fatura.',
+          'İhalelerin tamamen kaldırılması.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Acil sağlık alımlarında bile limit kontrolü, eksiksiz hasta/doktor belgeleri ve teklif-fatura uyumu şeffaflığın temelidir.',
+      },
+    ],
+  },
 ];
