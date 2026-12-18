@@ -39,6 +39,8 @@ const els = {
   sideNextBtn: document.getElementById('sideNextBtn'),
   soundToggleBtn: document.getElementById('soundToggleBtn'),
   fullscreenBtn: document.getElementById('fullscreenBtn'),
+  shareBookBtn: document.getElementById('shareBookBtn'),
+  shareToast: document.getElementById('shareToast'),
   libraryToggleBtn: document.getElementById('libraryToggleBtn'),
   libraryDrawer: document.getElementById('libraryDrawer'),
   drawerBackdrop: document.getElementById('drawerBackdrop'),
@@ -156,12 +158,13 @@ function goToPage(targetIndex, { animate = true } = {}) {
   }
 }
 
-function selectBook(index) {
+function selectBook(index, { pushHistory = true } = {}) {
   if (index < 0 || index >= COMIC_BOOKS.length) return;
   state.bookIndex = index;
   state.pageIndex = 0;
   state.activeTermIndex = null;
   resetQuiz();
+  syncUrl(getCurrentBook(), { push: pushHistory });
   renderAll();
   closeLibraryDrawer();
 }
@@ -225,6 +228,16 @@ function renderCover(book) {
             <span>Kitabı Aç</span>
             <span aria-hidden="true">→</span>
           </button>
+          <button type="button" class="cover-share-btn" id="coverShareBtn" title="Bu sayının direkt linkini paylaş">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+            </svg>
+            <span>Paylaş</span>
+          </button>
           <span class="cover-reading-info">${book.pages.length} sayfa · ${escapeHtml(book.readingTime)}</span>
         </div>
       </div>
@@ -252,6 +265,7 @@ function renderCover(book) {
   prioritizeVisibleImage(document.getElementById('activeCoverImg'), book, 1);
 
   document.getElementById('openBookBtn')?.addEventListener('click', () => goToPage(1));
+  document.getElementById('coverShareBtn')?.addEventListener('click', () => shareBook(book));
   const coverArt = document.getElementById('coverArtTrigger');
   coverArt?.addEventListener('click', () => goToPage(1));
   coverArt?.addEventListener('keydown', (e) => {
@@ -386,6 +400,7 @@ function renderBackCover(book) {
 
         <div class="backcover-actions">
           <button type="button" class="secondary-action-btn" id="rereadBookBtn">↺ Baştan Oku</button>
+          <button type="button" class="secondary-action-btn" id="endShareBtn">Bu Sayıyı Paylaş</button>
           <button type="button" class="secondary-action-btn" id="openLibraryFromEndBtn">Kitaplığı Aç</button>
           ${
             state.bookIndex < COMIC_BOOKS.length - 1
@@ -400,6 +415,7 @@ function renderBackCover(book) {
   `;
 
   document.getElementById('rereadBookBtn')?.addEventListener('click', () => goToPage(0));
+  document.getElementById('endShareBtn')?.addEventListener('click', () => shareBook(book));
   document.getElementById('openLibraryFromEndBtn')?.addEventListener('click', openLibraryDrawer);
   document.getElementById('nextBookFromEndBtn')?.addEventListener('click', () => selectBook(state.bookIndex + 1));
   renderQuiz(book);
@@ -678,6 +694,12 @@ function bindEvents() {
   });
 
   els.fullscreenBtn.addEventListener('click', toggleFullscreen);
+  els.shareBookBtn?.addEventListener('click', () => shareBook(getCurrentBook()));
+
+  window.addEventListener('popstate', () => {
+    applyUrlState();
+    renderAll();
+  });
 
   els.libraryToggleBtn.addEventListener('click', () => {
     const isOpen = els.libraryDrawer.classList.contains('is-open');
@@ -836,6 +858,115 @@ function scheduleSequentialPreload(book, startFromPageNumber = 1) {
   loadNext(0);
 }
 
+let toastTimer = null;
+
+function showShareToast(message) {
+  if (!els.shareToast) return;
+  els.shareToast.textContent = message;
+  els.shareToast.hidden = false;
+  window.requestAnimationFrame(() => {
+    els.shareToast.classList.add('is-visible');
+  });
+  if (toastTimer) window.clearTimeout(toastTimer);
+  toastTimer = window.setTimeout(() => {
+    els.shareToast.classList.remove('is-visible');
+    window.setTimeout(() => {
+      els.shareToast.hidden = true;
+    }, 200);
+  }, 2800);
+}
+
+function getBookShareUrl(book) {
+  const url = new URL(window.location.href);
+  url.search = '';
+  url.hash = '';
+  url.searchParams.set('rapor', book.id);
+  return url.toString();
+}
+
+function syncUrl(book, { push = false } = {}) {
+  const targetUrl = getBookShareUrl(book);
+  document.title = `${book.reportCode} — ${book.title} | Sayıştay Çizgi Kitaplığı`;
+  try {
+    if (push) {
+      window.history.pushState({ bookId: book.id }, '', targetUrl);
+    } else {
+      window.history.replaceState({ bookId: book.id }, '', targetUrl);
+    }
+  } catch {
+    // Ignore history API restrictions in opaque origins
+  }
+}
+
+function applyUrlState() {
+  const params = new URLSearchParams(window.location.search);
+  const hashId = window.location.hash ? decodeURIComponent(window.location.hash.slice(1)) : '';
+  const requestedId = (params.get('rapor') || hashId || '').trim();
+
+  if (requestedId) {
+    const foundIdx = COMIC_BOOKS.findIndex((b) => b.id === requestedId);
+    if (foundIdx !== -1) {
+      state.bookIndex = foundIdx;
+    }
+  }
+
+  const book = getCurrentBook();
+  const sayfaParam = params.get('sayfa');
+  if (sayfaParam !== null) {
+    const parsedPage = Number(sayfaParam);
+    if (Number.isInteger(parsedPage) && parsedPage >= 0 && parsedPage <= getLastPageIndex(book)) {
+      state.pageIndex = parsedPage;
+    } else {
+      state.pageIndex = 0;
+    }
+  } else {
+    state.pageIndex = 0;
+  }
+
+  state.activeTermIndex = null;
+  resetQuiz();
+  document.title = `${book.reportCode} — ${book.title} | Sayıştay Çizgi Kitaplığı`;
+}
+
+async function copyTextFallback(text) {
+  if (navigator.clipboard?.writeText) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+}
+
+async function shareBook(book) {
+  const shareUrl = getBookShareUrl(book);
+  const shareTitle = `${book.reportCode} — ${book.title}`;
+  const shareText = `${book.title} (${book.institution}) — Sayıştay Çizgi Kitaplığı`;
+  const isTouchDevice = window.matchMedia?.('(pointer: coarse)').matches;
+
+  if (isTouchDevice && navigator.share) {
+    try {
+      await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+      return;
+    } catch (err) {
+      if (err?.name === 'AbortError') return;
+    }
+  }
+
+  try {
+    await copyTextFallback(shareUrl);
+    showShareToast(`Paylaşım linki kopyalandı: ${book.reportCode}`);
+  } catch {
+    showShareToast(shareUrl);
+  }
+}
+
 function renderAll() {
   renderLibrary();
   renderBookView();
@@ -844,4 +975,5 @@ function renderAll() {
 
 // Initialize
 bindEvents();
+applyUrlState();
 renderAll();
