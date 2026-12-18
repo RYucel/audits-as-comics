@@ -1368,4 +1368,155 @@ export const COMIC_BOOKS = [
       },
     ],
   },
+  {
+    id: 'rapor-md102025',
+    reportCode: 'MD 10/2025',
+    year: 2025,
+    auditPeriod: '143/2024 İhalesi (2024–2025 Denetimi)',
+    institution: 'KIB-TEK & Merkezi İhale Komisyonu (MİK)',
+    title: 'Devlette Söz Uçar, Yazılı Kayıt Kalır',
+    subtitle: '34.000 sayaç ihalesinde iki haftada sözlü olarak 699.000 Euro artırılan tahmini bedel, kaybolan mühendis raporu ve kapanıştan sonra dosyaya giren belgeler.',
+    readingTime: '3 dk',
+    coverImage: 'assets/comics/rapor-md102025/page-1.webp',
+    thumbImage: 'assets/comics/rapor-md102025/thumb.webp',
+    accentColor: '#b92b27',
+    tags: ['KIB-TEK & MİK', 'Kamu İhalesi', 'Şeffaflık & Kayıt'],
+    keyMetrics: [
+      { label: 'Sözlü Tahmini Bedel Artışı', value: '+699.000 €', tone: 'danger' },
+      { label: 'İhale Sözleşme Bedeli', value: '4.346.740 €', tone: 'neutral' },
+      { label: 'Kayıp Teknik Rapor', value: '10.06.2024', tone: 'warning' },
+      { label: 'Hukuk Dairesine Sevk', value: '3 Ağır Bulgu', tone: 'danger' },
+    ],
+    takeaway:
+      'Kamu ihalelerinde "şifahen araştırdık" veya "sözlü istedik" geçerli değildir. Hesap cetvelinden teknik rapora ve kapanış anındaki sertifikalara kadar yazılı kayıt zinciri koptuğunda şeffaflık ve adil yarış ortadan kalkar.',
+    pages: [
+      {
+        number: 1,
+        title: 'Tek Kalan Rakip ve Üç Ağır Kural İhlali',
+        image: 'assets/comics/rapor-md102025/page-1.webp',
+        alt: 'Sayfa 1: KIB-TEKin MİK üzerinden açtığı 143/2024 sayılı 34.000 elektronik sayaç ihalesi, tek rakibin çekilmesiyle Elif LPG A.Ş. ile 4.346.740 Euro sözleşme imzalanması ve Sayıştay Denetçileri Numan Önder ile Elif Biryılmaz Karakaşlının MD 10/2025 raporundaki 3 ağır ihlali incelemesi.',
+        summary:
+          '2024 yılında KIB-TEK, 34.000 elektronik sayaç için Merkezi İhale Komisyonu (MİK) üzerinden 143/2024 sayılı dev bir ihale açıyor. Tek rakip çekilince 17.07.2024’te KDV hariç 4.346.740 Euro bedelle sözleşme imzalanıyor. Her şey bitmiş gibi görünse de Sayıştay’ın MD 10/2025 raporu ihale sürecinde 3 ağır kural ihlali yakalıyor!',
+        callout: 'Bulgu 3.4, 3.6 ve 3.8: Kamu kaynağı harcanırken sadece sonuca değil, ihalenin kurallara uygun yürütülüp yürütülmediğine de bakılır.',
+        terms: [
+          {
+            term: 'Merkezi İhale Komisyonu (MİK)',
+            definition: 'Kamu kurumlarının büyük tutarlı mal ve hizmet alım ihalelerini yasal kurallara göre yürüten ve sonuçlandıran merkezi devlet kurulu.',
+          },
+          {
+            term: 'İhale Dosyası',
+            definition: 'Tahmini maliyet hesabından tekliflere ve teknik değerlendirme raporlarına kadar tüm adımların yazılı olarak saklandığı resmi kayıt bütünü.',
+          },
+        ],
+      },
+      {
+        number: 2,
+        title: 'İki Haftada Sözlü Olarak +699.000 Euro Artış',
+        image: 'assets/comics/rapor-md102025/page-2.webp',
+        alt: 'Sayfa 2: Tahmini değerin 21.03.2024te 5.096.200 Eurodan 05.04.2024te 5.795.200 Euroya (+699.000 Euro) çıkarılması, Tahmini Değer Hesap Cetvelinin hiç olmaması ve 20/2016 Yasa Madde 44(1) yazılılık kuralı.',
+        summary:
+          'İhale açılmadan hemen önce tahmini değer iki haftada 5.096.200 Euro’dan 5.795.200 Euro’ya —tam 699.000 Euro— artırılmış! Ancak fiyatın nasıl hesaplandığını gösteren zorunlu "Tahmini Değer Hesap Cetveli" ne MİK ne de KIB-TEK dosyasında var. Genel Müdür "şifahen araştırma ve görüşmelerle yaptık" dese de 20/2016 sayılı Yasa sözlü tahminle ihale bedeli belirlenmesini açıkça yasaklıyor!',
+        callout: '20/2016 Sayılı Yasa Md. 9, 19 ve 44(1): Kamu ihalesinde tüm bilgi, hesap ve talepler yazılı olmak zorundadır.',
+        terms: [
+          {
+            term: 'Tahmini Değer Hesap Cetveli',
+            definition: 'İhaleye çıkmadan önce alınacak malın piyasa fiyat araştırmasını ve maliyet hesabını kalem kalem gösteren zorunlu yazılı tablo.',
+          },
+          {
+            term: 'Şifahen',
+            definition: 'Yazılı belgeye dayanmadan, yalnızca sözlü görüşme veya konuşma yoluyla yapılan işlem. Kamu ihale hukukunda geçersizdir.',
+          },
+        ],
+      },
+      {
+        number: 3,
+        title: 'Komisyona Sunulmayan Kayıp Mühendis Raporu',
+        image: 'assets/comics/rapor-md102025/page-3.webp',
+        alt: 'Sayfa 3: 10.06.2024te KIB-TEK mühendisleri Hasan Yücesan ve Serkan Dokuzların ciddi eksikler içeren teknik raporu tutanaksız MİK personeline teslim etmesi, MİK Başkanı Salih Canseçin rapor bize sunulmadı demesi ve 02.07.2024 ek raporunun o rapora atıf yapması.',
+        summary:
+          '10.06.2024’te KIB-TEK mühendisleri teknik inceleme raporunda şartname çelişkileri, üreticiye ait test laboratuvarı şüphesi ve eksik yalıtım sınıfı tespit edip raporu tutanaksız olarak MİK personeline teslim ediyor. MİK Başkanı "böyle bir rapor Komisyonumuza hiç sunulmadı" diyor; fakat hem sendika EL-SEN raporu Sayıştay’a ulaştırıyor hem de MİK’in istediği 02.07.2024 tarihli ek rapor doğrudan o "kayıp" rapora atıf yapıyor!',
+        callout: 'Resmi evraklar tutanakla teslim edilmediğinde kritik teknik uyarılar karar masasından kaybolabiliyor.',
+        terms: [
+          {
+            term: 'Bağımsız Test Laboratuvarı',
+            definition: 'Ürünü üreten firmadan tamamen bağımsız olan ve cihazın güvenlik/kalite standartlarını tarafsızca test eden yetkili kuruluş.',
+          },
+          {
+            term: 'Yalıtım Sınıfı',
+            definition: 'Elektrik sayaçlarının elektrik kaçağı, toz ve neme karşı ne kadar güvenli korunduğunu gösteren teknik standart.',
+          },
+        ],
+      },
+      {
+        number: 4,
+        title: 'İhale Kapandıktan Haftalar Sonra Giren Belgeler',
+        image: 'assets/comics/rapor-md102025/page-4.webp',
+        alt: 'Sayfa 4: Zorunlu Belge Kontrol Formunda sertifika bölümünün olmaması, 22.05.2024 ihale kapanışından haftalar sonra 04.06.2024 TSE ve 01.07.2024 Bakanlık akreditasyon belgelerinin sözlü taleple dosyaya girmesi.',
+        summary:
+          'Yasa Madde 64(2) gereği ihale kapanışında zorunlu sertifikaları denetleyen "Zorunlu Belge Kontrol Formu"nda sertifika bölümü hiç açılmamış! İhale 22.05.2024’te kapandığı halde laboratuvar akreditasyon belgeleri (04.06.2024 TSE ve 01.07.2024 Bakanlık yazıları) haftalar sonra "sözlü taleple" dosyaya girmiş. Oysa Yasa Madde 44(1) açık: Sözlü talep yapılamaz, kapanıştan sonra eksik zorunlu belge tamamlatılamaz!',
+        callout: 'İhale kapandıktan sonra bir firmaya eksik belge tamamlama şansı verilmesi eşit rekabet kuralını bozar.',
+        terms: [
+          {
+            term: 'Zorunlu Belge Kontrol Formu',
+            definition: 'İhale teklif süresi bittiği anda her firmanın zorunlu sertifika ve belgelerinin tam olup olmadığını kayıt altına alan resmi kontrol listesi.',
+          },
+          {
+            term: 'Akreditasyon Belgesi',
+            definition: 'Bir test laboratuvarının uluslararası standartlarda ölçüm yapmaya yetkili ve güvenilir olduğunu kanıtlayan resmi onay belgesi.',
+          },
+        ],
+      },
+      {
+        number: 5,
+        title: 'Kopan Kayıt Zinciri ve Hukuk Dairesine Sevk',
+        image: 'assets/comics/rapor-md102025/page-5.webp',
+        alt: 'Sayfa 5: Bulgu 3.4 (Hesap Cetveli Yok, Sözlü Artış), Bulgu 3.6 (Kayıp Rapor Çelişkisi) ve Bulgu 3.8 (Eksik Form, Kapanış Sonrası Belge) kapsamında MD 10/2025 dosyasının KKTC Hukuk Dairesine sevk edilmesi.',
+        summary:
+          'Sayıştay üç kırık halkayı birleştiriyor: 1) Hesap cetveli olmadan +699.000 € sözlü artış (Bulgu 3.4), 2) Kayıp teknik rapor çelişkisi (Bulgu 3.6) ve 3) Eksik kontrol formuyla kapanış sonrası alınan belgeler (Bulgu 3.8). 20/2016 sayılı Yasa Md. 6(1)’deki şeffaflık ve hesap verilebilirlik ilkeleri ihlal edildiği için 143/2024 ihale dosyası KKTC Hukuk Dairesi’ne sevk ediliyor!',
+        callout: 'Devlette söz uçar, yazılı kayıt kalır — kayıt zinciri koptuğunda konu artık hukukun işidir.',
+        terms: [
+          {
+            term: 'Yazılı Kayıt Zinciri',
+            definition: 'Kamu kararlarının kim tarafından, hangi tarihte ve hangi belgeye dayanarak alındığını baştan sona kanıtlayan kesintisiz resmi evrak izi.',
+          },
+          {
+            term: 'Şeffaflık İlkesi (Md. 6/1)',
+            definition: 'Kamu ihalelerinin gizli veya sözlü işlemlerle değil, kamuoyu ve denetim makamlarının açıkça inceleyebileceği kurallarla yürütülmesi zorunluluğu.',
+          },
+        ],
+      },
+    ],
+    quiz: [
+      {
+        question: '143/2024 sayaç ihalesi açılmadan önce tahmini değer iki haftada 699.000 Euro artırılırken hangi zorunlu belge dosyada yoktu?',
+        options: [
+          'Tahmini Değer Hesap Cetveli (yazılı maliyet tablosu).',
+          'Elektrik faturası örneği.',
+          'Bina kira sözleşmesi.',
+        ],
+        correctIndex: 0,
+        explanation: 'Doğru! Fiyatın nasıl hesaplandığını gösteren zorunlu Tahmini Değer Hesap Cetveli ne KIB-TEK ne de MİK dosyasında vardı; artış sözlü araştırmayla yapılmıştı.',
+      },
+      {
+        question: '22.05.2024 ihale kapanış tarihinden haftalar sonra dosyaya eklenen laboratuvar akreditasyon belgeleri neden yasaya aykırı bulundu?',
+        options: [
+          'Belgeler renkli yazıcıdan çıktığı için.',
+          '20/2016 sayılı Yasa’ya göre sözlü talep yapılamaz ve ihale kapandıktan sonra eksik zorunlu belge tamamlatılamaz.',
+          'Belgeler çok uzun olduğu için.',
+        ],
+        correctIndex: 1,
+        explanation: 'Harika! İhale kapandıktan sonra eksik zorunlu belgelerin sözlü taleple sonradan dosyaya eklenmesi Yasa Madde 44(1) ve eşit rekabet kurallarına aykırıdır.',
+      },
+      {
+        question: 'Sayıştay MD 10/2025 raporunda tespit ettiği üç ağır kural ihlali (Bulgu 3.4, 3.6 ve 3.8) sonucunda ne yaptı?',
+        options: [
+          'Sözlü açıklama yeterli diyerek dosyayı kapattı.',
+          'Dosyayı hukuki ve adli inceleme için KKTC Hukuk Dairesi’ne sevk etti.',
+          'Sayaç sayısını iki katına çıkardı.',
+        ],
+        correctIndex: 1,
+        explanation: 'Tam isabet! Yazılı kayıt zinciri ve şeffaflık kuralları ihlal edildiği için Bulgu 3.4, 3.6 ve 3.8 resmen KKTC Hukuk Dairesi’ne sevk edildi.',
+      },
+    ],
+  },
 ];

@@ -13,6 +13,7 @@ Gençlere KKTC Sayıştay denetim raporlarını anlaşılır, görsel ve etkile�
 7. **MD 13/2026** — *4,3 Milyon Euro’luk Sayaç İhalesinde Eriyen Kalkan* (KIB-TEK)
 8. **MD 16/2026** — *Flaş Patlıyor Ama Ceza Neden Kesilmiyor?* (Ulaştırma Bakanlığı & Polis Genel Müdürlüğü)
 9. **Çevre Denetimi · Kalecik** — *Denizimiz İhmale Gelmez: Kalecik Fuel Oil Felaketi* (Çevre Koruma Dairesi & Aksa Enerji)
+10. **MD 10/2025** — *Devlette Söz Uçar, Yazılı Kayıt Kalır* (KIB-TEK & Merkezi İhale Komisyonu — 143/2024 Sayaç İhalesi)
 
 ## Özellikler
 

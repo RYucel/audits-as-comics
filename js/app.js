@@ -606,7 +606,7 @@ function renderLibrary() {
   els.libraryList.innerHTML = `
     ${booksHtml}
     <div class="library-upcoming">
-      <strong>2026 Seçkisi · ${COMIC_BOOKS.length} Cilt Tamamlandı</strong>
+      <strong>Sayıştay Seçkisi · ${COMIC_BOOKS.length} Cilt Yayında</strong>
       Toplam ${totalPages} çizgi roman sayfası ve ${totalQuestions} soruluk Mini Denetçi Testi ile KKTC Sayıştay raporları gençlerin dilinde.
     </div>
   `;
